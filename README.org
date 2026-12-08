@@ -2,9 +2,60 @@
 #+author: Mr. Maxwell
 
 
-* Information
+* Physical Sciences (HS-PS)
 
-[[https://tylermaxwell.co/science/][webpage]]
+** HS-PS1: Matter and Its Interactions (HS-PS1-1 through HS-PS1-8) — 
 
-work desktop test
-test push
+Periodic table and atomic properties, chemical bonding and reactions, reaction rates and equilibrium, conservation of atoms/mass, and nuclear processes (fission, fusion, radioactive decay).
+
+
+** HS-PS2: Motion and Stability: Forces and Interactions (HS-PS2-1 through HS-PS2-6) — 
+
+Newton's second law, conservation of momentum, collision force devices, gravitational and electrostatic forces, electric currents and magnetic fields, and molecular-level structure/function in materials.
+
+
+** HS-PS3: Energy (HS-PS3-1 through HS-PS3-5) — 
+
+Energy conservation and transfer in systems, macroscopic/microscopic particle motion and energy, energy-converting devices, thermal energy transfer and entropy/thermodynamics, and fields.
+
+
+** HS-PS4: Waves and Their Applications in Technologies for Information Transfer (HS-PS4-1 through HS-PS4-5) — 
+
+Wave properties, electromagnetic radiation and quantum/wave models, digital vs. analog information transmission, and wave-based technologies.
+
+* Life Sciences (HS-LS)
+
+** HS-LS1: From Molecules to Organisms: Structures and Processes (HS-LS1-1 through HS-LS1-7) — 
+
+DNA structure and protein synthesis, hierarchical body systems, homeostasis and feedback mechanisms, mitosis and cell differentiation, photosynthesis, cellular respiration, and matter/energy cycling in organisms.
+
+
+** HS-LS2: Ecosystems: Interactions, Energy, and Dynamics (HS-LS2-1 through HS-LS2-8) — 
+
+Carrying capacity and factors affecting biodiversity/populations, matter cycling and energy flow (aerobic/anaerobic), ecosystem dynamics and resilience, human impacts on ecosystems, and group behavior.
+** HS-LS3: Heredity: Inheritance and Variation of Traits (HS-LS3-1 through HS-LS3-3) — 
+
+Role of DNA and chromosomes in inheritance, causes of inheritable genetic variation (meiosis, replication errors, environmental mutations), and statistics/probability of trait variation in populations.
+** HS-LS4: Biological Evolution: Unity and Diversity (HS-LS4-1 through HS-LS4-6) — 
+
+Empirical evidence for common ancestry and evolution, natural selection and adaptation, environmental changes driving speciation or extinction, and simulations/solutions to protect biodiversity.
+
+* Earth and Space Sciences (HS-ESS)
+
+** HS-ESS1: Earth's Place in the Universe (HS-ESS1-1 through HS-ESS1-6) — 
+
+Lifespan of the Sun and nuclear fusion, the Big Bang and light spectra, nucleosynthesis in stars, Kepler's laws and orbital motion, and radiometric dating / Earth's geologic history.
+
+** HS-ESS2: Earth's Systems (HS-ESS2-1 through HS-ESS2-7) — 
+
+Earth's surface features and internal convection/plate tectonics, climate and Earth-system feedbacks, properties of water and surface processes, weather and climate models, the carbon cycle, and coevolution of life and Earth's systems.
+** HS-ESS3: Earth and Human Activity (HS-ESS3-1 through HS-ESS3-6) — 
+
+Natural resources, natural hazards, human impacts on Earth systems, sustainability and management of human impacts, global climate change, and biogeochemical/climate impacts of human activity.
+
+* Engineering Design (HS-ETS1)
+
+** HS-ETS1: Engineering Design (HS-ETS1-1 through HS-ETS1-4) — 
+
+Defining global problems with criteria and constraints, breaking complex problems into manageable engineering sub-problems, evaluating solutions using trade-offs and constraints, and using computer simulations to model system impacts.
+

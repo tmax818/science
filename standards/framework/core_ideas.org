@@ -21,6 +21,8 @@ The existence of atoms, now supported by evidence from modern instruments, was f
 
 How do particles combine to form the variety of matter one observes?
 
+
+
 While too small to be seen with visible light, atoms have substructures of their own. They have a small central region or nucleus—containing protons and neutrons—surrounded by a larger region containing electrons. The number of protons in the atomic nucleus (atomic number) is the defining characteristic of each element; different isotopes of the same element differ in the number of neutrons only. Despite the immense variation and number of substances, there are only some 100 different stable elements.
 
 Each element has characteristic chemical properties. The periodic table, a systematic representation of known elements, is organized horizontally by increasing atomic number and vertically by families of elements with related chemical properties. The development of the periodic table (which occurred well before atomic substructure was understood) was a major advance, as its patterns suggested and led to the identification of additional elements with particular properties. Moreover, the table’s patterns are now recognized as related to the atom’s outermost electron patterns, which play an important role in explaining chemical reactivity and bond formation, and the periodic table continues to be a useful way to organize this information.
