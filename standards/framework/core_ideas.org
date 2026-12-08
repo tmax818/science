@@ -1256,8 +1256,6 @@ By the end of grade 2. Some kinds of severe weather are more likely than others 
 
 By the end of grade 5. A variety of hazards result from natural processes (e.g., earthquakes, tsunamis, volcanic eruptions, severe weather, floods, coastal erosion). Humans cannot eliminate natural hazards but can take steps to reduce their impacts.
 
-Page 194
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 By the end of grade 8. Some natural hazards, such as volcanic eruptions and severe weather, are preceded by phenomena that allow for reliable predictions. Others, such as earthquakes, occur suddenly and with no notice, and thus they are not yet predictable. However, mapping the history of natural hazards in a region, combined with an understanding of related geological forces can help forecast the locations and likelihoods of future events.
 
 
@@ -1373,27 +1371,6 @@ have deep impacts on society and the environment. The impacts may not have been 
 
 The fields of science and engineering are mutually supportive. New technologies expand the reach of science, allowing the study of realms previously inaccessible to investigation; scientists depend on the work of engineers to produce the instruments and computational tools they need to conduct research. Engineers in turn depend on the work of scientists to understand how different technologies work so they can be improved; scientific discoveries are exploited to create new technologies in the first place. Scientists and engineers often work together in teams, especially in new fields, such as nanotechnology or synthetic biology that blur the lines between science and engineering. Students should come to understand these interactions and at increasing levels of sophistication as they mature. Their appreciation of the interface of science, engineering, and society should give them deeper insights into local, national, and global issues.
 
-BOX 8-2
-
-CORE AND COMPONENT IDEAS IN ENGINEERING,
-TECHNOLOGY, AND APPLICATIONS OF SCIENCE
-
-Core Idea ETS1: Engineering Design
-
-ETS1.A: Defining and Delimiting an Engineering Problem
-
-ETS1.B: Developing Possible Solutions
-
-ETS1.C: Optimizing the Design Solution
-
-Core Idea ETS2: Links Among Engineering, Technology, Science, and Society
-
-ETS2.A: Interdependence of Science, Engineering, and Technology
-
-ETS2.B: Influence of Engineering, Technology, and Science on Society and the Natural World
-
-Page 204
-Suggested Citation: "8 Dimension 3: Disciplinary Core Ideas - Engineering, Technology, and Applications of Science." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 The 2010 National Academy of Engineering report Standards for K-12 Engineering Education? [1] concluded that it is not appropriate at present to develop standalone K-12 engineering standards. But the report also made it clear that engineering concepts and skills are already embedded in existing standards for science and technology education, at both the state and national levels—and the report recommended that this practice continue. In addition, it affirmed the value of teaching engineering ideas, particularly engineering design, to young students.
 
 In line with those conclusions and recommendations, the goal of this section of the framework—and of this chapter—is not to replace current K-12 engineering and technology courses. The chapter’s goal is rather to strengthen the science education provided to K-12 students by making the connections between engineering, technology, and applications of science explicit, both for standards developers and curriculum developers. In that way, we hope to ensure that all students, whatever their path through K-12 education, gain an appreciation of these connections.
@@ -1425,13 +1402,7 @@ By the end of grade 8. The more precisely a design task’s criteria and constra
 
 By the end of grade 12. Design criteria and constraints, which typically reflect the needs of the end-user of a technology or process, address such things as the product’s or system’s function (what job it will perform and how), its durability, and limits on its size and cost. Criteria and constraints also include satisfying any requirements set by society, such as taking issues of risk mitigation into account, and they should be quantified to the extent possible and stated in such a way that one can tell if a given design meets them.
 
-Humanity faces major global challenges today, such as the need for supplies of clean water and food or for energy sources that minimize pollution, which can be addressed through engineering. These global challenges also may
-
-Page 206
-Suggested Citation: "8 Dimension 3: Disciplinary Core Ideas - Engineering, Technology, and Applications of Science." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-
-
-have manifestations in local communities. But whatever the scale, the first thing that engineers do is define the problem and specify the criteria and constraints for potential solutions.
+Humanity faces major global challenges today, such as the need for supplies of clean water and food or for energy sources that minimize pollution, which can be addressed through engineering. These global challenges also may have manifestations in local communities. But whatever the scale, the first thing that engineers do is define the problem and specify the criteria and constraints for potential solutions.
 
 *** ETS1.B: DEVELOPING POSSIBLE SOLUTIONS
 
@@ -1441,13 +1412,7 @@ The creative process of developing a new design to solve a problem is a central 
 
 Models allow the designer to better understand the features of a design problem, visualize elements of a possible solution, predict a design’s performance, and guide the development of feasible solutions (or, if possible, the optimal solution). A physical model can be manipulated and tested for parameters of interest, such as strength, flexibility, heat conduction, fit with other components, and durability. Scale models and prototypes are particular types of physical models. Graphical models, such as sketches and drawings, permit engineers to easily share and discuss design ideas and to rapidly revise their thinking based on input from others.
 
-Mathematical models allow engineers to estimate the effects of a change in one feature of the design (e.g., material composition, ambient temperature) on other features, or on performance as a whole, before the designed product
-
-Page 207
-Suggested Citation: "8 Dimension 3: Disciplinary Core Ideas - Engineering, Technology, and Applications of Science." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-Models allow the designer to better understand the features of a design problem, visualize elements of a possible solution, predict a design’s performance, and guide the development of feasible solutions.
-
-is actually built. Mathematical models are often embedded in computer-based simulations. Computer-aided design (CAD) and computer-aided manufacturing (CAM) are modeling tools commonly used in engineering.
+Mathematical models allow engineers to estimate the effects of a change in one feature of the design (e.g., material composition, ambient temperature) on other features, or on performance as a whole, before the designed product is actually built. Mathematical models are often embedded in computer-based simulations. Computer-aided design (CAD) and computer-aided manufacturing (CAM) are modeling tools commonly used in engineering.
 
 Data from models and experiments can be analyzed to make decisions about modifying a design. The analysis may reveal performance information, such as which criteria a design meets, or predict how well the overall designed system or system component will behave under certain conditions. If analysis reveals that the predicted performance does not align with desired criteria, the design can be adjusted.
 
@@ -1459,13 +1424,9 @@ By the end of grade 5. Research on a problem should be carried out—for example
 
 There are many types of models, ranging from simple physical models to computer models. They can be used to investigate how a design might work, communicate the design to others, and compare different designs.
 
-Page 208
-Suggested Citation: "8 Dimension 3: Disciplinary Core Ideas - Engineering, Technology, and Applications of Science." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 By the end of grade 8. A solution needs to be tested, and then modified on the basis of the test results, in order to improve it. There are systematic processes for evaluating solutions with respect to how well they meet the criteria and constraints of a problem. Sometimes parts of different solutions can be combined to create a solution that is better than any of its predecessors. In any case, it is important to be able to communicate and explain solutions to others.
 
 Models of all kinds are important for testing solutions, and computers are a valuable tool for simulating systems. Simulations are useful for predicting what would happen if various parameters of the model were changed, as well as for making improvements to the model based on peer and leader (e.g., teacher) feedback.
-
-
 
 By the end of grade 12. Complicated problems may need to be broken down into simpler components in order to develop and test solutions. When evaluating solutions, it is important to take into account a range of constraints, including cost, safety, reliability, and aesthetics, and to consider social, cultural, and environmental impacts. Testing should lead to improvements in the design through an iterative procedure.
 
@@ -1489,11 +1450,7 @@ By the end of grade 2. Because there is always more than one possible solution t
 
 By the end of grade 5. Different solutions need to be tested in order to determine which of them best solves the problem, given the criteria and the constraints.
 
-By the end of grade 8. There are systematic processes for evaluating solutions with respect to how well they meet the criteria and constraints of a problem. Comparing different designs could involve running them through the same kinds of tests and systematically recording the results to determine which design performs best. Although one design may not perform the best across all tests, identifying the characteristics of the design that performed the best in each test can provide useful information for the redesign process—that is, some of those characteristics may be
-
-Page 210
-Suggested Citation: "8 Dimension 3: Disciplinary Core Ideas - Engineering, Technology, and Applications of Science." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-incorporated into the new design. This iterative process of testing the most promising solutions and modifying what is proposed on the basis of the test results leads to greater refinement and ultimately to an optimal solution. Once such a suitable solution is determined, it is important to describe that solution, explain how it was developed, and describe the features that make it successful.
+By the end of grade 8. There are systematic processes for evaluating solutions with respect to how well they meet the criteria and constraints of a problem. Comparing different designs could involve running them through the same kinds of tests and systematically recording the results to determine which design performs best. Although one design may not perform the best across all tests, identifying the characteristics of the design that performed the best in each test can provide useful information for the redesign process—that is, some of those characteristics may be incorporated into the new design. This iterative process of testing the most promising solutions and modifying what is proposed on the basis of the test results leads to greater refinement and ultimately to an optimal solution. Once such a suitable solution is determined, it is important to describe that solution, explain how it was developed, and describe the features that make it successful.
 
 By the end of grade 12. The aim of engineering is not simply to find a solution to a problem but to design the best solution under the given constraints and criteria. Optimization can be complex, however, for a design problem with numerous desired qualities or outcomes. Criteria may need to be broken down into simpler ones that can be approached systematically, and decisions about the priority of certain criteria over others (trade-offs) may be needed. The comparison of multiple designs can be aided by a trade-off matrix. Sometimes a numerical weighting system can help evaluate a design against multiple criteria. When evaluating solutions, all relevant considerations, including cost, safety, reliability, and aesthetic, social, cultural, and environmental impacts, should be included. Testing should lead to design improvements through an iterative process, and computer simulations are one useful way of running such tests.
 
@@ -1503,7 +1460,7 @@ How are engineering, technology, science, and society interconnected?
 
 New insights from science often catalyze the emergence of new technologies and their applications, which are developed using engineering design. In turn, new technologies open opportunities for new scientific investigations. Together, advances in science, engineering, and technology can have—and indeed have had—profound effects on human society, in such areas as agriculture, transportation, health care, and communication, and on the natural environment. Each system can change significantly when new technologies are introduced, with both desired effects and unexpected outcomes.
 
-ETS2.A: INTERDEPENDENCE OF SCIENCE, ENGINEERING, AND TECHNOLOGY
+*** ETS2.A: INTERDEPENDENCE OF SCIENCE, ENGINEERING, AND TECHNOLOGY
 
 What are the relationships among science, engineering, and technology?
 
@@ -1529,7 +1486,7 @@ Page 212
 Suggested Citation: "8 Dimension 3: Disciplinary Core Ideas - Engineering, Technology, and Applications of Science." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 involve scientists, engineers, and others with wide ranges of expertise. For example, developing a means for safely and securely disposing of nuclear waste will require the participation of engineers with specialties in nuclear engineering, transportation, construction, and safety; it is likely to require as well the contributions of scientists and other professionals from such diverse fields as physics, geology, economics, psychology, and sociology.
 
-ETS2.B: INFLUENCE OF ENGINEERING, TECHNOLOGY, AND SCIENCE ON SOCIETY AND THE NATURAL WORLD
+*** ETS2.B: INFLUENCE OF ENGINEERING, TECHNOLOGY, AND SCIENCE ON SOCIETY AND THE NATURAL WORLD
 
 How do science, engineering, and the technologies that result from them affect the ways in which people live? How do they affect the natural world?
 
@@ -1557,7 +1514,7 @@ Page 214
 Suggested Citation: "8 Dimension 3: Disciplinary Core Ideas - Engineering, Technology, and Applications of Science." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 By the end of grade 12. Modern civilization depends on major technological systems, including those related to agriculture, health, water, energy, transportation, manufacturing, construction, and communications. Engineers continuously modify these technological systems by applying scientific knowledge and engineering design practices to increase benefits while decreasing costs and risks. Widespread adoption of technological innovations often depends on market forces or other societal demands, but it may also be subject to evaluation by scientists and engineers and to eventual government regulation. New technologies can have deep impacts on society and the environment, including some that were not anticipated or that may build up over time to a level that requires attention or mitigation. Analysis of costs, environmental impacts, and risks, as well as of expected benefits, is a critical aspect of decisions about technology use.
 
-REFERENCES
+** REFERENCES
 
 1. National Academy of Engineering. (2010). Standards for K-12 Engineering Education? Committee on Standards for K-12 Engineering Education. Washington, DC: The National Academies Press.
 
