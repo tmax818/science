@@ -488,13 +488,7 @@ Understanding of waves and their interactions with matter has been used to desig
 
 Light waves, radio waves, microwaves, and infrared waves are applied to communications systems, many of which use digitized signals (i.e., sent as wave pulses) as a more reliable way to convey information. Signals that humans cannot sense directly can be detected by appropriately designed devices (e.g., telescopes, cell phones, wired or wireless computer networks). When in digitized form, information can be recorded, stored for future recovery, and transmitted over long distances without significant degradation.
 
-
-
-Medical imaging devices collect and interpret signals from waves that can travel through the body and are affected by, and thus gather information about, structures and motion within it (e.g., ultrasound, X-rays). Sonar (based on sound pulses) can be used to measure the depth of the sea, and a system based on laser pulses can measure the distance to objects in space, because it is
-
-Page 137
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-known how fast sound travels in water and light travels in a vacuum. The better the interaction of the wave with the medium is understood, the more detailed the information that can be extracted (e.g., medical imaging or astronomical observations at multiple frequencies).
+Medical imaging devices collect and interpret signals from waves that can travel through the body and are affected by, and thus gather information about, structures and motion within it (e.g., ultrasound, X-rays). Sonar (based on sound pulses) can be used to measure the depth of the sea, and a system based on laser pulses can measure the distance to objects in space, because it is known how fast sound travels in water and light travels in a vacuum. The better the interaction of the wave with the medium is understood, the more detailed the information that can be extracted (e.g., medical imaging or astronomical observations at multiple frequencies).
 
 **** Grade Band Endpoints for PS4.C
 
@@ -526,11 +520,7 @@ National Academies of Sciences, Engineering, and Medicine. 2012. A Framework for
 
 The life sciences focus on patterns, processes, and relationships of living organisms. Life is self-contained, self-sustaining, self-replicating, and evolving, operating according to laws of the physical world, as well as genetic programming. Life scientists use observations, experiments, hypotheses, tests, models, theory, and technology to explore how life works. The study of life ranges over scales from single molecules, through organisms and ecosystems, to the entire biosphere, that is all life on Earth. It examines processes that occur on time scales from the blink of an eye to those that happen over billions of years. Living systems are interconnected and interacting. Although living organisms respond to the physical environment or geosphere, they have also fundamentally changed Earth over evolutionary time. Rapid advances in life sciences are helping to provide biological solutions to societal problems related to food, energy, health, and environment.
 
-From viruses and bacteria to plants to fungi to animals, the diversity of the millions of life forms on Earth is astonishing. Without unifying principles, it would be difficult to make sense of the living world and apply those understandings to solving problems. A core principle of the life sciences is that all organisms are related by evolution and that evolutionary processes have led to the tremendous diversity of the biosphere. There is diversity within species as well as between species. Yet what is learned about the function of a gene or a cell or a process in one organism is relevant to other organisms because of their ecological interactions and evolutionary relatedness. Evolution and its underlying genetic
-
-Page 140
-Suggested Citation: "6 Dimension 3: Disciplinary Core Ideas - Life Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-mechanisms of inheritance and variability are key to understanding both the unity and the diversity of life on Earth.
+From viruses and bacteria to plants to fungi to animals, the diversity of the millions of life forms on Earth is astonishing. Without unifying principles, it would be difficult to make sense of the living world and apply those understandings to solving problems. A core principle of the life sciences is that all organisms are related by evolution and that evolutionary processes have led to the tremendous diversity of the biosphere. There is diversity within species as well as between species. Yet what is learned about the function of a gene or a cell or a process in one organism is relevant to other organisms because of their ecological interactions and evolutionary relatedness. Evolution and its underlying genetic mechanisms of inheritance and variability are key to understanding both the unity and the diversity of life on Earth.
 
 The committee developed four core ideas reflecting unifying principles in life sciences. These core ideas are essential for a conceptual understanding of the life sciences and will enable students to make sense of emerging research findings. We begin at the level of organisms, delving into the many processes and structures, at scales ranging from components as small as individual atoms to organ systems that are necessary for life to be sustained. Our focus then broadens to consider organisms in their environment—how they interact with the environment’s living (biotic) and physical (abiotic) features. Next the chapter considers how organisms reproduce, passing genetic information to their offspring, and how these mechanisms lead to variability and hence diversity within species. Finally, the core ideas in the life sciences culminate with the principle that evolution can explain how the diversity that is observed within species has led to the diversity of life across species through a process of descent with adaptive modification. Evolution also accounts for the remarkable similarity of the fundamental characteristics of all species.
 
@@ -550,53 +540,7 @@ begins with a discussion of the converging evidence for shared ancestry that has
 
 These four core ideas, which represent basic life sciences fields of investigation—structures and processes in organisms, ecology, heredity, and evolution—have a long history and solid foundation based on the research evidence established by many scientists working across multiple fields. The role of unifying principles in advancing modern life sciences is articulated in The Role of Theory in Advancing 21st-Century Biology and A New Biology for the 21st Century [2, 3]. In developing these core ideas, the committee also drew on the established K-12 science education literature, including National Science Education Standards and Benchmarks for Science Literacy [4, 5]. The ideas also incorporate contemporary documents, such as the Science College Board Standards for College Success [6], and the ideas are consistent with frameworks for national and international assessments, such as those of the National Assessment of Educational Progress (NAEP), the Programme for International Student Assessment (PISA), and the Trends in International Mathematics and Science Study (TIMSS) [7-9]. Furthermore, the ideas align with the core concepts for biological literacy for undergraduates to build on as described in the American Association for the Advancement of Science (AAAS) report Vision and Change in Undergraduate Biology Education [10].
 
-Page 142
-Suggested Citation: "6 Dimension 3: Disciplinary Core Ideas - Life Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-BOX 6-1
-
-CORE AND COMPONENT IDEAS IN THE LIFE SCIENCES
-
-Core Idea LS1: From Molecules to Organisms: Structures and Processes
-
-LS1.A: Structure and Function
-
-LS1.B: Growth and Development of Organisms
-
-LS1.C: Organization for Matter and Energy Flow in Organisms
-
-LS1.D: Information Processing
-
-Core Idea LS2: Ecosystems: Interactions, Energy, and Dynamics
-
-LS2.A: Interdependent Relationships in Ecosystems
-
-LS2.B: Cycles of Matter and Energy Transfer in Ecosystems
-
-LS2.C: Ecosystem Dynamics, Functioning, and Resilience
-
-LS2.D: Social Interactions and Group Behavior
-
-Core Idea LS3: Heredity: Inheritance and Variation of Traits
-
-LS3.A: Inheritance of Traits
-
-LS3.B: Variation of Traits
-
-Core Idea LS4: Biological Evolution: Unity and Diversity
-
-LS4.A: Evidence of Common Ancestry and Diversity
-
-LS4.B: Natural Selection
-
-LS4.C: Adaptation
-
-LS4.D: Biodiversity and Humans
-
-Page 143
-Suggested Citation: "6 Dimension 3: Disciplinary Core Ideas - Life Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-Core Idea LS1
-
-From Molecules to Organisms: Structures and Processes
+Core Idea LS1 From Molecules to Organisms: Structures and Processes
 
 How do organisms live, grow, respond to their environment, and reproduce?
 
@@ -608,13 +552,7 @@ LS1.A: STRUCTURE AND FUNCTION
 
 How do the structures of organisms enable life’s functions?
 
-A central feature of life is that organisms grow, reproduce, and die. They have characteristic structures (anatomy and morphology), functions (molecular-scale processes to organism-level physiology), and behaviors (neurobiology and, for some animal species, psychology). Organisms and their parts are made of cells, which are the structural units of life and which themselves have molecular substructures that support their functioning. Organisms range in composition from a single cell (unicellular microorganisms) to multicellular organisms, in which different groups of large numbers of cells work together to form systems
-
-
-
-Page 144
-Suggested Citation: "6 Dimension 3: Disciplinary Core Ideas - Life Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-of tissues and organs (e.g., circulatory, respiratory, nervous, musculoskeletal), that are specialized for particular functions.
+A central feature of life is that organisms grow, reproduce, and die. They have characteristic structures (anatomy and morphology), functions (molecular-scale processes to organism-level physiology), and behaviors (neurobiology and, for some animal species, psychology). Organisms and their parts are made of cells, which are the structural units of life and which themselves have molecular substructures that support their functioning. Organisms range in composition from a single cell (unicellular microorganisms) to multicellular organisms, in which different groups of large numbers of cells work together to form systems of tissues and organs (e.g., circulatory, respiratory, nervous, musculoskeletal), that are specialized for particular functions.
 
 Special structures within cells are also responsible for specific cellular functions. The essential functions of a cell involve chemical reactions between many types of molecules, including water, proteins, carbohydrates, lipids, and nucleic acids. All cells contain genetic information, in the form of DNA. Genes are specific regions within the extremely large DNA molecules that form the chromosomes. Genes contain the instructions that code for the formation of molecules called proteins, which carry out most of the work of cells to perform the essential functions of life. That is, proteins provide structural components, serve as signaling devices, regulate cell activities, and determine the performance of cells through their enzymatic actions.
 
@@ -640,11 +578,7 @@ How do organisms grow and develop?
 
 The characteristic structures, functions, and behaviors of organisms change in predictable ways as they progress from birth to old age. For example, upon reaching adulthood, organisms can reproduce and transfer their genetic information to their offspring. Animals engage in behaviors that increase their chances for reproduction, and plants may develop specialized structures and/or depend on animal behavior to accomplish reproduction.
 
-Understanding how a single cell can give rise to a complex, multicellular organism builds on the concepts of cell division and gene expression. In multi-cellular organisms, cell division is an essential component of growth, development, and repair. Cell division occurs via a process called mitosis: when a cell divides in two, it passes identical genetic material to two daughter cells. Successive divisions produce many cells. Although the genetic material in each of the cells is identical, small differences in the immediate environments activate or inactivate different genes, which can cause the cells to develop slightly differently. This process of differentiation allows the body to form specialized cells that perform diverse functions, even though they are all descended from a single cell, the fertilized egg. Cell growth and differentiation are the mechanisms by which a fertilized egg develops into a complex organism. In sexual reproduction, a specialized type of cell division
-
-Page 146
-Suggested Citation: "6 Dimension 3: Disciplinary Core Ideas - Life Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-called meiosis occurs and results in the production of sex cells, such as gametes (sperm and eggs) or spores, which contain only one member from each chromosome pair in the parent cell.
+Understanding how a single cell can give rise to a complex, multicellular organism builds on the concepts of cell division and gene expression. In multi-cellular organisms, cell division is an essential component of growth, development, and repair. Cell division occurs via a process called mitosis: when a cell divides in two, it passes identical genetic material to two daughter cells. Successive divisions produce many cells. Although the genetic material in each of the cells is identical, small differences in the immediate environments activate or inactivate different genes, which can cause the cells to develop slightly differently. This process of differentiation allows the body to form specialized cells that perform diverse functions, even though they are all descended from a single cell, the fertilized egg. Cell growth and differentiation are the mechanisms by which a fertilized egg develops into a complex organism. In sexual reproduction, a specialized type of cell division called meiosis occurs and results in the production of sex cells, such as gametes (sperm and eggs) or spores, which contain only one member from each chromosome pair in the parent cell.
 
 **** Grade Band Endpoints for LS1.B
 
@@ -1028,65 +962,19 @@ The committee’s efforts have been strongly influenced by several recent effort
 
 Vast amounts of new data, especially from satellites, together with modern computational models, are revealing the complexity of the interacting systems that control Earth’s ever-changing surface. And many of the conclusions drawn from this science, along with some of the evidence from which they are drawn, are accessible to today’s students.
 
-Page 171
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-BOX 7-1
-
-CORE AND COMPONENT IDEAS IN EARTH AND SPACE SCIENCES
-
-Core Idea ESS1: Earth’s Place in the Universe
-
-ESS1.A: The Universe and Its Stars
-
-ESS1.B: Earth and the Solar System
-
-ESS1.C: The History of Planet Earth
-
-Core Idea ESS2: Earth’s Systems
-
-ESS2.A: Earth Materials and Systems
-
-ESS2.B: Plate Tectonics and Large-Scale System Interactions
-
-ESS2.C: The Roles of Water in Earth’s Surface Processes
-
-ESS2.D: Weather and Climate
-
-ESS2.E: Biogeology
-
-Core Idea ESS3: Earth and Human Activity
-
-ESS3.A: Natural Resources
-
-ESS3.B: Natural Hazards
-
-ESS3.C: Human Impacts on Earth Systems
-
-ESS3.D: Global Climate Change
-
-Page 172
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-
-
 Essential Principles and Fundamental Concepts of Atmospheric Science [3], and Climate Literacy: The Essential Principles of Climate Sciences [4]. The selection of much of the framework’s content was informed by these documents, thereby ensuring that the ESS core ideas we present are not only current and accurate but also relevant; they express content that the science research communities themselves recognize as being most important.
 
 The framework includes a broader range of ideas in ESS than previous efforts related to science education standards, largely because of pertinent recent developments in ESS and the increasing societal importance of Earth-related issues. Astronomy and space exploration have prompted new ideas about how the universe works and of humans’ place in it. Advances in imaging the interior of Earth have revised conceptions of how the planet formed and continues to evolve. Vast amounts of new data, especially from satellites, together with modern computational models, are revealing the complexity of the interacting systems that control Earth’s ever-changing surface. And many of the conclusions drawn from this science, along with some of the evidence from which they are drawn, are accessible to today’s students. Consequently, the story of Earth and the evolution of its systems, as it can be understood at the K-12 level, is much richer than what has been taught at this level in the past. Thus some of the framework’s essential elements differ considerably from previous standards for K-12 science and engineering education.
 
-The most important justification for the framework’s increased emphasis on ESS is the rapidly increasing relevance of earth science to so many aspects of human society. It may seem as if natural hazards, such as earthquakes and hurricanes, have been more active in recent years, but this is primarily because the growing population of cities has heightened their impacts. The rapidly rising number of humans on the planet—doubling in number roughly every 40 years—combined with increased global industrialization, has also stressed limited planetary
+The most important justification for the framework’s increased emphasis on ESS is the rapidly increasing relevance of earth science to so many aspects of human society. It may seem as if natural hazards, such as earthquakes and hurricanes, have been more active in recent years, but this is primarily because the growing population of cities has heightened their impacts. The rapidly rising number of humans on the planet—doubling in number roughly every 40 years—combined with increased global industrialization, has also stressed limited planetary resources of water, arable land, plants and animals, minerals, and hydrocarbons. Only in the relatively recent past have people begun to recognize the dramatic role humans play as an essentially geological force on the surface of Earth, affecting large-scale conditions and processes.
 
-Page 173
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-resources of water, arable land, plants and animals, minerals, and hydrocarbons. Only in the relatively recent past have people begun to recognize the dramatic role humans play as an essentially geological force on the surface of Earth, affecting large-scale conditions and processes.
-
-Core Idea ESS1
-
-Earth’s Place in the Universe
+** Core Idea ESS1 Earth’s Place in the Universe
 
 What is the universe, and what is Earth’s place in it?
 
 The planet Earth is a tiny part of a vast universe that has developed over a huge expanse of time. The history of the universe, and of the structures and objects within it, can be deciphered using observations of their present condition together with knowledge of physics and chemistry. Similarly, the patterns of motion of the objects in the solar system can be described and predicted on the basis of observations and an understanding of gravity. Comprehension of these patterns can be used to explain many Earth phenomena, such as day and night, seasons, tides, and phases of the moon. Observations of other solar system objects and of Earth itself can be used to determine Earth’s age and the history of large-scale changes in its surface.
 
-ESS1.A: THE UNIVERSE AND ITS STARS
+*** ESS1.A: THE UNIVERSE AND ITS STARS
 
 What is the universe, and what goes on in stars?
 
@@ -1112,9 +1000,7 @@ By the end of grade 8. Patterns of the apparent motion of the sun, the moon, and
 
 By the end of grade 12. The star called the sun is changing and will burn out over a life span of approximately 10 billion years. The sun is just one of more than 200 billion stars in the Milky Way galaxy, and the Milky Way is just one of hundreds of billions of galaxies in the universe. The study of stars’ light spectra and brightness is used to identify compositional elements of stars, their movements, and their distances from Earth.
 
-Page 175
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-ESS1.B: EARTH AND THE SOLAR SYSTEM
+*** ESS1.B: EARTH AND THE SOLAR SYSTEM
 
 What are the predictable patterns caused by Earth’s movement in the solar system?
 
@@ -1124,13 +1010,7 @@ Earth and the moon, sun, and planets have predictable patterns of movement. Thes
 
 Gravity holds Earth in orbit around the sun, and it holds the moon in orbit around Earth. The pulls of gravity from the sun and the moon cause the patterns of ocean tides. The moon’s and sun’s positions relative to Earth cause lunar and solar eclipses to occur. The moon’s monthly orbit around Earth, the relative positions of the sun, the moon, and the observer and the fact that it shines by reflected sunlight explain the observed phases of the moon.
 
-Even though Earth’s orbit is very nearly circular, the intensity of sunlight falling on a given location on the planet’s surface changes as it orbits around the sun. Earth’s spin axis is tilted relative to the plane of its orbit, and the seasons are
-
-Earth and the moon, sun, and planets have predictable patterns of movement. These patterns, which are explainable by gravitational forces and conservation laws, in turn explain many large-scale phenomena observed on Earth.
-
-Page 176
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-a result of that tilt. The intensity of sunlight striking Earth’s surface is greatest at the equator. Seasonal variations in that intensity are greatest at the poles.
+Even though Earth’s orbit is very nearly circular, the intensity of sunlight falling on a given location on the planet’s surface changes as it orbits around the sun. Earth’s spin axis is tilted relative to the plane of its orbit, and the seasons are a result of that tilt. The intensity of sunlight striking Earth’s surface is greatest at the equator. Seasonal variations in that intensity are greatest at the poles.
 
 **** Grade Band Endpoints for ESS1.B
 
@@ -1144,9 +1024,7 @@ By the end of grade 8. The solar system consists of the sun and a collection of 
 
 By the end of grade 12. Kepler’s laws describe common features of the motions of orbiting objects, including their elliptical paths around the sun. Orbits may change due to the gravitational effects from, or collisions with, other objects in the solar system. Cyclical changes in the shape of Earth’s orbit around the sun, together with changes in the orientation of the planet’s axis of rotation, both occurring over tens to hundreds of thousands of years, have altered the intensity and distribution of sunlight falling on Earth. These phenomena cause cycles of ice ages and other gradual climate changes.
 
-Page 177
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-ESS1.C: THE HISTORY OF PLANET EARTH
+*** ESS1.C: THE HISTORY OF PLANET EARTH
 
 How do people reconstruct and date events in Earth’s planetary history?
 
@@ -1186,13 +1064,9 @@ ESS2.A: EARTH MATERIALS AND SYSTEMS
 
 How do Earth’s major systems interact?
 
-Earth is a complex system of interacting subsystems: the geosphere, hydrosphere, atmosphere, and biosphere. The geosphere includes a hot and mostly metallic inner core; a mantle of hot, soft, solid rock; and a crust of rock, soil, and sediments. The atmosphere is the envelope of gas surrounding the planet. The hydrosphere is the ice, water vapor, and liquid water in the atmosphere, ocean, lakes, streams, soils, and groundwater. The presence of living organisms of any type defines the biosphere; life can be found in many parts of the geosphere, hydrosphere, and atmosphere. Humans are of course part of the biosphere, and human activities have important impacts on all of Earth’s systems.
+Earth is a complex system of interacting subsystems: the geosphere, hydrosphere, atmosphere, and biosphere. The <<<geosphere>>> includes a hot and mostly metallic inner core; a mantle of hot, soft, solid rock; and a crust of rock, soil, and sediments. The <<<atmosphere>>> is the envelope of gas surrounding the planet. The <<<hydrosphere>>> is the ice, water vapor, and liquid water in the atmosphere, ocean, lakes, streams, soils, and groundwater. The presence of living organisms of any type defines the <<<biosphere>>>; life can be found in many parts of the geosphere, hydrosphere, and atmosphere. Humans are of course part of the biosphere, and human activities have important impacts on all of Earth’s systems.
 
-All Earth processes are the result of energy flowing and matter cycling within and among Earth’s systems. This energy originates from the sun and from
-
-Page 180
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-Earth’s interior. Transfers of energy and the movements of matter can cause chemical and physical changes among Earth’s materials and living organisms.
+All Earth processes are the result of energy flowing and matter cycling within and among Earth’s systems. This energy originates from the sun and from Earth’s interior. Transfers of energy and the movements of matter can cause chemical and physical changes among Earth’s materials and living organisms.
 
 Solid rocks, for example, can be formed by the cooling of molten rock, the accumulation and consolidation of sediments, or the alteration of older rocks by heat, pressure, and fluids. These processes occur under different circumstances and produce different types of rock. Physical and chemical interactions among rocks, sediments, water, air, and plants and animals produce soil. In the carbon, water, and nitrogen cycles, materials cycle between living and nonliving forms and among the atmosphere, soil, rocks, and ocean.
 
@@ -1206,37 +1080,24 @@ Earth’s systems are dynamic; they interact over a wide range of temporal and s
 
 By the end of grade 2. Wind and water can change the shape of the land. The resulting landforms, together with the materials on the land, provide homes for living things.
 
-Page 181
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 By the end of grade 5. Earth’s major systems are the geosphere (solid and molten rock, soil, and sediments), the hydrosphere (water and ice), the atmosphere (air), and the biosphere (living things, including humans). These systems interact in multiple ways to affect Earth’s surface materials and processes. The ocean supports a variety of ecosystems and organisms, shapes landforms, and influences climate. Winds and clouds in the atmosphere interact with the landforms to determine patterns of weather. Rainfall helps shape the land and affects the types of living things found in a region. Water, ice, wind, living organisms, and gravity break rocks, soils, and sediments into smaller particles and move them around. Human activities affect Earth’s systems and their interactions at its surface.
 
 By the end of grade 8. All Earth processes are the result of energy flowing and matter cycling within and among the planet’s systems. This energy is derived from the sun and Earth’s hot interior. The energy that flows and matter that cycles produce chemical and physical changes in Earth’s materials and living organisms. The planet’s systems interact over scales that range from microscopic to global in size, and they operate over fractions of a second to billions of years. These interactions have shaped Earth’s history and will determine its future.
 
-
-
 By the end of grade 12. Earth’s systems, being dynamic and interacting, cause feedback effects that can increase or decrease the original changes. A deep knowledge of how feedbacks work within and among Earth’s systems is still lacking, thus limiting scientists’ ability to predict some changes and their impacts.
 
 Evidence from deep probes and seismic waves, reconstructions of historical changes in Earth’s surface and its magnetic field, and an understanding of physical and chemical processes lead to a model of Earth with a hot but solid inner core, a liquid outer core, a solid mantle and crust. The top part of the mantle, along with the crust, forms structures known as tectonic plates (link to ESS2.B). Motions of the mantle and its plates occur primarily through thermal convection, which involves the cycling of matter due to the outward flow of energy from Earth’s interior and the gravitational movement of denser materials
-
-Page 182
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 toward the interior. The geological record shows that changes to global and regional climate can be caused by interactions among changes in the sun’s energy output or Earth’s orbit, tectonic events, ocean circulation, volcanic activity, glaciers, vegetation, and human activities. These changes can occur on a variety of time scales from sudden (e.g., volcanic ash clouds) to intermediate (ice ages) to very long-term tectonic cycles.
 
-ESS2.B: PLATE TECTONICS AND LARGE-SCALE SYSTEM INTERACTIONS
+*** ESS2.B: PLATE TECTONICS AND LARGE-SCALE SYSTEM INTERACTIONS
 
 Why do the continents move, and what causes earthquakes and volcanoes?
 
-Plate tectonics is the unifying theory that explains the past and current movements of the rocks at Earth’s surface and provides a coherent account of its geological history. This theory is supported by multiple evidence streams—for example, the consistent patterns of earthquake locations, evidence of ocean floor spreading over time given by tracking magnetic patterns in undersea rocks and coordinating them with changes to Earth’s magnetic axis data, the warping of the land under loads (such as lakes and ice sheets), which show that the solid mantle’s rocks can bend and even flow.
+<<<Plate tectonics>>> is the unifying theory that explains the past and current movements of the rocks at Earth’s surface and provides a coherent account of its geological history. This theory is supported by multiple evidence streams—for example, the consistent patterns of earthquake locations, evidence of ocean floor spreading over time given by tracking magnetic patterns in undersea rocks and coordinating them with changes to Earth’s magnetic axis data, the warping of the land under loads (such as lakes and ice sheets), which show that the solid mantle’s rocks can bend and even flow.
 
 The lighter and less dense continents are embedded in heavier and denser upper-mantle rocks, and together they make up the moving tectonic plates of the lithosphere (Earth’s solid outer layer, i.e., the crust and upper mantle). Tectonic plates are the top parts of giant convection cells that bring matter from the hot inner mantle up to the cool surface. These movements are driven by the release of energy (from radioactive decay of unstable isotopes within Earth’s interior) and by the cooling and gravitational downward motion of the dense material of the plates after subduction (one plate being drawn under another). The plates move across Earth’s surface, carrying the continents, creating and destroying ocean basins, producing earthquakes and volcanoes, and forming mountain ranges and plateaus.
 
-Most continental and ocean floor features are the result of geological activity and earthquakes along plate boundaries. The exact patterns depend on whether
-
-Plate tectonics is the unifying theory that explains the past and current movements of the rocks at Earth’s surface and provides a coherent account of its geological history.
-
-Page 183
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-the plates are being pushed together to create mountains or deep ocean trenches, being pulled apart to form new ocean floor at mid-ocean ridges, or sliding past each other along surface faults. Most distributions of rocks within Earth’s crust, including minerals, fossil fuels, and energy resources, are a direct result of the history of plate motions and collisions and the corresponding changes in the configurations of the continents and ocean basins.
+Most continental and ocean floor features are the result of geological activity and earthquakes along plate boundaries. The exact patterns depend on whether the plates are being pushed together to create mountains or deep ocean trenches, being pulled apart to form new ocean floor at mid-ocean ridges, or sliding past each other along surface faults. Most distributions of rocks within Earth’s crust, including minerals, fossil fuels, and energy resources, are a direct result of the history of plate motions and collisions and the corresponding changes in the configurations of the continents and ocean basins.
 
 This history is still being written. Continents are continually being shaped and reshaped by competing constructive and destructive geological processes. North America, for example, has gradually grown in size over the past 4 billion years through a complex set of interactions with other continents, including the addition of many new crustal segments.
 
@@ -1250,9 +1111,8 @@ By the end of grade 8. Plate tectonics is the unifying theory that explains the 
 
 By the end of grade 12. The radioactive decay of unstable isotopes continually generates new energy within Earth’s crust and mantle providing the primary source of the heat that drives mantle convection. Plate tectonics can be viewed as the surface expression of mantle convection.
 
-Page 184
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-ESS2.C: THE ROLES OF WATER IN EARTH’S SURFACE PROCESSES
+
+*** ESS2.C: THE ROLES OF WATER IN EARTH’S SURFACE PROCESSES
 
 How do the properties and movements of water shape Earth’s surface and affect its systems?
 
@@ -1276,19 +1136,17 @@ By the end of grade 5. Water is found almost everywhere on Earth: as vapor; as f
 
 By the end of grade 8. Water continually cycles among land, ocean, and atmosphere via transpiration, evaporation, condensation and crystallization, and precipitation as well as downhill flows on land. The complex patterns of the changes and the movement of water in the atmosphere, determined by winds, landforms, and ocean temperatures and currents, are major determinants of local weather patterns. Global movements of water and its changes in form are propelled by sunlight and gravity. Variations in density due to variations in temperature and salinity drive a global pattern of interconnected ocean currents. Water’s movements—both on the land and underground—cause weathering and erosion, which change the land’s surface features and create underground formations.
 
-
-
 By the end of grade 12. The abundance of liquid water on Earth’s surface and its unique combination of physical and chemical properties are central to the planet’s dynamics. These properties include water’s exceptional capacity to
 
 Page 186
 Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 absorb, store, and release large amounts of energy; transmit sunlight; expand upon freezing; dissolve and transport materials; and lower the viscosities and melting points of rocks.
 
-ESS2.D: WEATHER AND CLIMATE
+*** ESS2.D: WEATHER AND CLIMATE
 
 What regulates weather and climate?
 
-Weather, which varies from day to day and seasonally throughout the year, is the condition of the atmosphere at a given place and time. Climate is longer term and location sensitive; it is the range of a region’s weather over 1 year or many years, and, because it depends on latitude and geography, it varies from place to place. Weather and climate are shaped by complex interactions involving sunlight, the ocean, the atmosphere, ice, landforms, and living things. These interactions can drive changes that occur over multiple time scales—from days, weeks, and months for weather to years, decades, centuries, and beyond—for climate.
+<<<Weather>>>, which varies from day to day and seasonally throughout the year, is the condition of the atmosphere at a given place and time. <<<Climate>>> is longer term and location sensitive; it is the range of a region’s weather over 1 year or many years, and, because it depends on latitude and geography, it varies from place to place. Weather and climate are shaped by complex interactions involving sunlight, the ocean, the atmosphere, ice, landforms, and living things. These interactions can drive changes that occur over multiple time scales—from days, weeks, and months for weather to years, decades, centuries, and beyond—for climate.
 
 The ocean exerts a major influence on weather and climate. It absorbs and stores large amounts of energy from the sun and releases it very slowly; in that way, the ocean moderates and stabilizes global climates. Energy is redistributed globally through ocean currents (e.g., the Gulf Stream) and also through atmospheric circulation (winds). Sunlight heats Earth’s surface, which in turn heats the atmosphere. The resulting temperature patterns, together with Earth’s rotation and the configuration of continents and oceans, control the large-scale patterns of atmospheric circulation. Winds gain energy and water vapor content as they cross hot ocean regions, which can lead to tropical storms.
 
@@ -1299,8 +1157,6 @@ Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sc
 Climate changes, which are defined as significant and persistent changes in an area’s average or extreme weather conditions, can occur if any of Earth’s systems change (e.g., composition of the atmosphere, reflectivity of Earth’s surface). Positive feedback loops can amplify the impacts of these effects and trigger relatively abrupt changes in the climate system; negative feedback loops tend to maintain stable climate conditions.
 
 Some climate changes in Earth’s history were rapid shifts (caused by events, such as volcanic eruptions and meteoric impacts, that suddenly put a large amount of particulate matter into the atmosphere or by abrupt changes in ocean currents); other climate changes were gradual and longer term—due, for example, to solar output variations, shifts in the tilt of Earth’s axis, or atmospheric change due to the rise of plants and other life forms that modified the atmosphere via photosynthesis. Scientists can infer these changes from geological evidence.
-
-
 
 Natural factors that cause climate changes over human time scales (tens or hundreds of years) include variations in the sun’s energy output, ocean circulation patterns, atmospheric composition, and volcanic activity. (See ESS3.D for a detailed discussion of human activities and global climate change.) When ocean currents change their flow patterns, such as during El Niño Southern Oscillation conditions, some global regions become warmer or wetter and others become colder or drier. Cumulative increases in the atmospheric concentration of carbon dioxide and other greenhouse gases, whether arising from natural sources or human industrial activity (see ESS3.D), increase the capacity of Earth to retain energy. Changes in surface or atmospheric reflectivity change the amount of energy from the sun that enters the planetary system. Icy surfaces, clouds, aerosols, and larger particles in the atmosphere, such as from volcanic ash, reflect sunlight and thereby decrease the amount of solar energy that can enter the weather/climate system. Conversely, dark surfaces (e.g., roads, most buildings) absorb sunlight and thus increase the energy entering the system.
 
@@ -1322,7 +1178,7 @@ Page 189
 Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Global climate models incorporate scientists’ best knowledge of physical and chemical processes and of the interactions of relevant systems. They are tested by their ability to fit past climate variations. Current models predict that, although future regional climate changes will be complex and varied, average global temperatures will continue to rise. The outcomes predicted by global climate models strongly depend on the amounts of human-generated greenhouse gases added to the atmosphere each year and by the ways in which these gases are absorbed by the ocean and the biosphere. Hence the outcomes depend on human behaviors (link to ESS3.D) as well as on natural factors that involve complex feedbacks among Earth’s systems (link to ESS2.A).
 
-ESS2.E: BIOGEOLOGY
+*** ESS2.E: BIOGEOLOGY
 
 How do living organisms alter Earth’s processes and structures?
 
@@ -1348,19 +1204,13 @@ By the end of grade 8. Evolution is shaped by Earth’s varying geological condi
 
 By the end of grade 12. The many dynamic and delicate feedbacks between the biosphere and other Earth systems cause a continual co-evolution of Earth’s surface and the life that exists on it.
 
-Core Idea ESS3
-
-Earth and Human Activity
+** Core Idea ESS3 Earth and Human Activity
 
 How do Earth’s surface processes and human activities affect each other?
 
-Earth’s surface processes affect and are affected by human activities. Humans depend on all of the planet’s systems for a variety of resources, some of which
+Earth’s surface processes affect and are affected by human activities. Humans depend on all of the planet’s systems for a variety of resources, some of which are renewable or replaceable and some of which are not. Natural hazards and other geological events can significantly alter human populations and activities. Human activities, in turn, can contribute to the frequency and intensity of some natural hazards. Indeed, humans have become one of the most significant agents of change in Earth’s surface systems. In particular, it has been shown that climate change—which could have large consequences for all of Earth’s surface systems, including the biosphere—is driven not only by natural effects but also by human activities. Sustaining the biosphere will require detailed knowledge and modeling of the factors that affect climate, coupled with the responsible management of natural resources.
 
-Page 191
-Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-are renewable or replaceable and some of which are not. Natural hazards and other geological events can significantly alter human populations and activities. Human activities, in turn, can contribute to the frequency and intensity of some natural hazards. Indeed, humans have become one of the most significant agents of change in Earth’s surface systems. In particular, it has been shown that climate change—which could have large consequences for all of Earth’s surface systems, including the biosphere—is driven not only by natural effects but also by human activities. Sustaining the biosphere will require detailed knowledge and modeling of the factors that affect climate, coupled with the responsible management of natural resources.
-
-ESS3.A: NATURAL RESOURCES
+*** ESS3.A: NATURAL RESOURCES
 
 How do humans depend on Earth’s resources?
 
@@ -1384,7 +1234,7 @@ By the end of grade 8. Humans depend on Earth’s land, ocean, atmosphere, and b
 
 By the end of grade 12. Resource availability has guided the development of human society. All forms of energy production and other resource extraction have associated economic, social, environmental, and geopolitical costs and risks, as well as benefits. New technologies and regulations can change the balance of these factors.
 
-ESS3.B: NATURAL HAZARDS
+*** ESS3.B: NATURAL HAZARDS
 
 How do natural hazards affect individuals and societies?
 
@@ -1414,7 +1264,7 @@ By the end of grade 8. Some natural hazards, such as volcanic eruptions and seve
 
 By the end of grade 12. Natural hazards and other geological events have shaped the course of human history by destroying buildings and cities, eroding land, changing the course of rivers, and reducing the amount of arable land. These events have significantly altered the sizes of human populations and have driven human migrations. Natural hazards can be local, regional, or global in origin, and their risks increase as populations grow. Human activities can contribute to the frequency and intensity of some natural hazards.
 
-ESS3.C: HUMAN IMPACTS ON EARTH SYSTEMS
+*** ESS3.C: HUMAN IMPACTS ON EARTH SYSTEMS
 
 How do humans change the planet?
 
@@ -1446,7 +1296,7 @@ By the end of grade 8. Human activities have significantly altered the biosphere
 
 By the end of grade 12. The sustainability of human societies and the biodiversity that supports them requires responsible management of natural resources. Scientists and engineers can make major contributions—for example, by developing technologies that produce less pollution and waste and that preclude ecosystem degradation. When the source of an environmental problem is understood and international agreement can be reached, human activities can be regulated to mitigate global impacts (e.g., acid rain and the ozone hole near Antarctica).
 
-ESS3.D: GLOBAL CLIMATE CHANGE
+*** ESS3.D: GLOBAL CLIMATE CHANGE
 
 How do people model and predict the effects of human activities on Earth’s climate?
 
@@ -1480,7 +1330,7 @@ By the end of grade 12. Global climate models are often used to understand the p
 
 Page 199
 Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFERENCES
+** REFERENCES
 
 1. Earth Science Literacy Initiative. (2010). Earth Science Literacy Principles: The Big Ideas and Supporting Concepts of Earth Science. Arlington, VA: National Science Foundation. Available: http://www.earthscienceliteracy.org/es_literacy_6may10_.pdf [June 2011].
 
@@ -1548,15 +1398,13 @@ The 2010 National Academy of Engineering report Standards for K-12 Engineering E
 
 In line with those conclusions and recommendations, the goal of this section of the framework—and of this chapter—is not to replace current K-12 engineering and technology courses. The chapter’s goal is rather to strengthen the science education provided to K-12 students by making the connections between engineering, technology, and applications of science explicit, both for standards developers and curriculum developers. In that way, we hope to ensure that all students, whatever their path through K-12 education, gain an appreciation of these connections.
 
-Core Idea ETS1
-
-Engineering Design
+** Core Idea ETS1 Engineering Design
 
 How do engineers solve problems?
 
 The design process—engineers’ basic approach to problem solving—involves many different practices. They include problem definition, model development and use, investigation, analysis and interpretation of data, application of mathematics and computational thinking, and determination of solutions. These engineering practices incorporate specialized knowledge about criteria and constraints, modeling and analysis, and optimization and trade-offs.
 
-ETS1.A: DEFINING AND DELIMITING AN ENGINEERING PROBLEM
+*** ETS1.A: DEFINING AND DELIMITING AN ENGINEERING PROBLEM
 
 What is a design for?
 What are the criteria and constraints of a successful solution?
@@ -1585,7 +1433,7 @@ Suggested Citation: "8 Dimension 3: Disciplinary Core Ideas - Engineering, Techn
 
 have manifestations in local communities. But whatever the scale, the first thing that engineers do is define the problem and specify the criteria and constraints for potential solutions.
 
-ETS1.B: DEVELOPING POSSIBLE SOLUTIONS
+*** ETS1.B: DEVELOPING POSSIBLE SOLUTIONS
 
 What is the process for developing potential design solutions?
 
@@ -1623,7 +1471,7 @@ By the end of grade 12. Complicated problems may need to be broken down into sim
 
 Both physical models and computers can be used in various ways to aid in the engineering design process. Physical models, or prototypes, are helpful in testing product ideas or the properties of different materials. Computers are useful for a variety of purposes, such as in representing a design in 3-D through CAD software; in troubleshooting to identify and describe a design problem; in running simulations to test different ways of solving a problem or to see which one is most efficient or economical; and in making a persuasive presentation to a client about how a given design will meet his or her needs.
 
-ETS1.C: OPTIMIZING THE DESIGN SOLUTION
+*** ETS1.C: OPTIMIZING THE DESIGN SOLUTION
 
 How can the various proposed design solutions be compared and improved?
 
@@ -1649,9 +1497,7 @@ incorporated into the new design. This iterative process of testing the most pro
 
 By the end of grade 12. The aim of engineering is not simply to find a solution to a problem but to design the best solution under the given constraints and criteria. Optimization can be complex, however, for a design problem with numerous desired qualities or outcomes. Criteria may need to be broken down into simpler ones that can be approached systematically, and decisions about the priority of certain criteria over others (trade-offs) may be needed. The comparison of multiple designs can be aided by a trade-off matrix. Sometimes a numerical weighting system can help evaluate a design against multiple criteria. When evaluating solutions, all relevant considerations, including cost, safety, reliability, and aesthetic, social, cultural, and environmental impacts, should be included. Testing should lead to design improvements through an iterative process, and computer simulations are one useful way of running such tests.
 
-Core Idea ETS2
-
-Links Among Engineering, Technology, Science, and Society
+** Core Idea ETS2 Links Among Engineering, Technology, Science, and Society
 
 How are engineering, technology, science, and society interconnected?
 
