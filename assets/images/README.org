@@ -1,9 +1,0 @@
-#+title: README
-#+author: Mr. Maxwell
-
-
-* Information
-
-[[https://tylermaxwell.co/science/][webpage]]
-
-work desktop test
