@@ -31,7 +31,7 @@ Within matter, atoms and their constituents are constantly in motion. The arrang
 
 Materials can be characterized by their intensive measureable properties. Different materials with different properties are suited to different uses. The ability to image and manipulate placement of individual atoms in tiny structures allows for the design of new types of materials with particular desired functionality (e.g., plastics, nanoparticles). Moreover, the modern explanation of how particular atoms influence the properties of materials or molecules is critical to understanding the physical and chemical functioning of biological systems.
 
-**** Grade Band Endpoints for PS1.A
+**** **** Grade Band Endpoints for PS1.A
 
 By the end of grade 2. Different kinds of matter exist (e.g., wood, metal, water), and many of them can be either solid or liquid, depending on temperature. Matter can be described and classified by its observable properties (e.g., visual, aural, textural), by its uses, and by whether it occurs naturally or is manufactured. Different properties are suited to different purposes. A great variety of objects can be built up from a small set of pieces (e.g., blocks, construction sets). Objects or samples of a substance can be weighed, and their size can be described and measured. (Boundary: volume is introduced only for liquid measure.)
 
@@ -61,7 +61,7 @@ Any chemical process involves a change in chemical bonds and the related bond en
 
 Understanding chemical reactions and the properties of elements is essential not only to the physical sciences but also is foundational knowledge for the life sciences and the earth and space sciences. The cycling of matter and associated transfers of energy in systems, of any scale, depend on physical and chemical processes. The reactivity of hydrogen ions gives rise to many biological and geophysical phenomena. The capacity of carbon atoms to form the backbone of extended molecular structures is essential to the chemistry of life. The carbon cycle involves transfers between carbon in the atmosphere—in the form of carbon dioxide—and carbon in living matter or formerly living matter (including fossil fuels). The proportion of oxygen molecules (i.e., oxygen in the form O2) in the atmosphere also changes in this cycle.
 
-**** Grade Band Endpoints for PS1.B
+**** **** Grade Band Endpoints for PS1.B
 
 By the end of grade 2. Heating or cooling a substance may cause changes that can be observed. Sometimes these changes are reversible (e.g., melting and freezing), and sometimes they are not (e.g., baking a cake, burning fuel).
 
@@ -83,11 +83,7 @@ What forces hold nuclei together and mediate nuclear processes?
 
 Phenomena involving nuclei are important to understand, as they explain the formation and abundance of the elements, radioactivity, the release of energy from the sun and other stars, and the generation of nuclear power. To explain and predict nuclear processes, two additional types of interactions—known as strong and weak nuclear interactions—must be introduced. They play a fundamental role in nuclei, although not at larger scales because their effects are very short range.
 
-The strong nuclear interaction provides the primary force that holds nuclei together and determines nuclear binding energies. Without it, the electromagnetic forces between protons would make all nuclei other than hydrogen unstable. Nuclear processes mediated by these interactions include fusion, fission, and the radioactive decays of unstable nuclei. These processes involve changes in nuclear
-
-Page 112
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-binding energies and masses (as described by E = mc2), and typically they release much more energy per atom involved than do chemical processes.
+The strong nuclear interaction provides the primary force that holds nuclei together and determines nuclear binding energies. Without it, the electromagnetic forces between protons would make all nuclei other than hydrogen unstable. Nuclear processes mediated by these interactions include fusion, fission, and the radioactive decays of unstable nuclei. These processes involve changes in nuclear binding energies and masses (as described by E = mc2), and typically they release much more energy per atom involved than do chemical processes.
 
 Nuclear fusion is a process in which a collision of two small nuclei eventually results in the formation of a single more massive nucleus with greater net binding energy and hence a release of energy. It occurs only under conditions of extremely high temperature and pressure. Nuclear fusion occurring in the cores of stars provides the energy released (as light) from those stars. The Big Bang produced matter in the form of hydrogen and smaller amounts of helium and lithium. Over time, stars (including supernova explosions) have produced and dispersed all the more massive atoms, starting from primordial low-mass elements, chiefly hydrogen.
 
@@ -101,7 +97,7 @@ In fission, fusion, and beta decay processes, atoms change type, but the total n
 
 Page 113
 Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-Grade Band Endpoints for PS1.C
+**** Grade Band Endpoints for PS1.C
 
 By the end of grade 2. [Intentionally left blank.]
 
@@ -135,7 +131,7 @@ Page 115
 Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 For speeds that are small compared with the speed of light, the momentum of an object is defined as its mass times its velocity. For any system of interacting objects, the total momentum within the system changes only due to transfer of momentum into or out of the system, either because of external forces acting on the system or because of matter flows. Within an isolated system of interacting objects, any change in momentum of one object is balanced by an equal and oppositely directed change in the total momentum of the other objects. Thus total momentum is a conserved quantity.
 
-**** Grade Band Endpoints for PS2.A
+**** **** Grade Band Endpoints for PS2.A
 
 By the end of grade 2. Objects pull or push each other when they collide or are connected. Pushes and pulls can have different strengths and directions. Pushing or pulling on an object can change the speed or direction of its motion and can start or stop it. An object sliding on a surface or sitting on a slope experiences a pull due to friction on the object due to the surface that opposes the object’s motion.
 
@@ -169,7 +165,7 @@ Electric forces and magnetic forces are different aspects of a single electromag
 
 The strong and weak nuclear interactions are important inside atomic nuclei. These short-range interactions determine nuclear sizes, stability, and rates of radioactive decay (see PS1.C).
 
-**** Grade Band Endpoints for PS2.B
+**** **** Grade Band Endpoints for PS2.B
 
 By the end of grade 2. When objects touch or collide, they push on one another and can change motion or shape.
 
@@ -199,7 +195,7 @@ Stability and instability in any system depend on the balance of competing effec
 
 When a system has a great number of component pieces, one may not be able to predict much about its precise future. For such systems (e.g., with very many colliding molecules), one can often predict average but not detailed properties and behaviors (e.g., average temperature, motion, and rates of chemical change but not the trajectories of particular molecules).
 
-**** Grade Band Endpoints for PS2.C
+**** **** Grade Band Endpoints for PS2.C
 
 By the end of grade 2. Whether an object stays still or moves often depends on the effects of multiple pushes and pulls on it (e.g., multiple players trying to pull an object in different directions). It is useful to investigate what pushes and pulls keep something in place (e.g., a ball on a slope, a ladder leaning on a wall) as well as what makes something change or move.
 
@@ -249,7 +245,7 @@ Electromagnetic radiation (such as light and X-rays) can be modeled as a wave of
 
 The idea that there are different forms of energy, such as thermal energy, mechanical energy, and chemical energy, is misleading, as it implies that the nature of the energy in each of these manifestations is distinct when in fact they all are ultimately, at the atomic scale, some mixture of kinetic energy, stored energy, and radiation. It is likewise misleading to call sound or light a form of energy; they are phenomena that, among their other properties, transfer energy from place to place and between objects.
 
-**** Grade Band Endpoints for PS3.A
+**** **** Grade Band Endpoints for PS3.A
 
 By the end of grade 2. [Intentionally left blank.]
 
@@ -324,7 +320,7 @@ force field between them changes. For any such pair of objects the force on each
 
 Patterns of motion, such as a weight bobbing on a spring or a swinging pendulum, can be understood in terms of forces at each instant or in terms of transformation of energy between the motion and one or more forms of stored energy. Elastic collisions between two objects can be modeled at the macroscopic scale using conservation of energy without having to examine the detailed microscopic forces.
 
-**** Grade Band Endpoints for PS3.C
+**** **** Grade Band Endpoints for PS3.C
 
 By the end of grade 2. A bigger push or pull makes things go faster. Faster speeds during a collision can cause a bigger change in shape of the colliding objects.
 
@@ -338,7 +334,8 @@ When two objects interacting through a force field change relative position, the
 
 Page 128
 Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-PS3.D: ENERGY IN CHEMICAL PROCESSES AND EVERYDAY LIFE
+
+*** PS3.D: ENERGY IN CHEMICAL PROCESSES AND EVERYDAY LIFE
 
 How do food and fuel provide energy?
 If energy is conserved, why do people say it is produced or used?
@@ -355,7 +352,7 @@ Page 129
 Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 system in unwanted ways (e.g., through friction, which eventually results in heat energy transfer to the surrounding environment). Improving efficiency reduces costs, waste materials, and many unintended environmental impacts.
 
-Grade Band Endpoints for PS3.D
+**** Grade Band Endpoints for PS3.D
 
 By the end of grade 2. When two objects rub against each other, this interaction is called friction. Friction between two surfaces can warm of both of them (e.g., rubbing hands together). There are ways to reduce the friction between two objects.
 
@@ -383,25 +380,19 @@ All forms of electricity generation and transportation fuels have associated eco
 
 Although energy cannot be destroyed, it can be converted to less useful forms—for example, to thermal energy in the surrounding environment. Machines are judged as efficient or inefficient based on the amount of energy input needed to perform a particular useful task. Inefficient machines are those that produce more waste heat while performing a task and thus require more energy input. It is therefore important to design for high efficiency so as to reduce costs, waste materials, and many environmental impacts.
 
-Core Idea PS4
-
-Waves and Their Applications in Technologies for Information Transfer
+** Core Idea PS4 Waves and Their Applications in Technologies for Information Transfer
 
 How are waves used to transfer energy and information?
 
 Waves are a repeating pattern of motion that transfers energy from place to place without overall displacement of matter. Light and sound are wavelike phenomena. By understanding wave properties and the interactions of electromagnetic radiation with matter, scientists and engineers can design systems for transferring information across long distances, storing information, and investigating nature on many scales—some of them far beyond direct human perception.
 
-Page 131
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-PS4.A: WAVE PROPERTIES
+*** PS4.A: WAVE PROPERTIES
 
 What are the characteristic properties and behaviors of waves?
 
 Whether a wave in water, a sound wave, or a light wave, all waves have some features in common. A simple wave has a repeating pattern of specific wavelength, frequency, and amplitude. The wavelength and frequency of a wave are related to one another by the speed of travel of the wave, which, for each type of wave, depends on the medium in which the wave is traveling. Waves can be combined with other waves of the same type to produce complex information-containing patterns that can be decoded at the receiving end. Waves, which transfer energy and any encoded information without the bulk motion of matter, can travel unchanged over long distances, pass through other waves undisturbed, and be detected and decoded far from where they were produced. Information can be digitized (converted into a numerical representation), sent over long distances as a series of wave pulses, and reliably stored in computer memory.
 
 Sound is a pressure wave in air or any other material medium. The human ear and brain working together are very good at detecting and decoding patterns of information in sound (e.g., speech and music) and distinguishing them from random noise.
-
-
 
 Resonance is a phenomenon in which waves add up in phase (i.e., matched peaks and valleys), thus growing in amplitude. Structures have particular frequencies at which they resonate when some time-varying force acting on them transfers energy to them. This phenomenon (e.g., waves in a stretched string, vibrating air in a pipe) is used in the design of all musical instruments and in the production of sound by the human voice.
 
@@ -411,7 +402,7 @@ Page 132
 Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 corresponding to each color. When a wave meets the surface between two different materials or conditions (e.g., air to water), part of the wave is reflected at that surface and another part continues on, but at a different speed. The change of speed of the wave when passing from one medium to another can cause the wave to change direction or refract. These wave properties are used in many applications (e.g., lenses, seismic probing of Earth).
 
-Grade Band Endpoints for PS4.A
+**** Grade Band Endpoints for PS4.A
 
 By the end of grade 2. Waves, which are regular patterns of motion, can be made in water by disturbing the surface. When waves move across the surface of deep water, the water goes up and down in place; it does not move in the direction of the wave—observe, for example, a bobbing cork or seabird—except when the water meets the beach. Sound can make matter vibrate, and vibrating matter can make sound.
 
@@ -435,7 +426,7 @@ Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences.
 
 Resonance is a phenomenon in which waves add up in phase in a structure, growing in amplitude due to energy input near the natural vibration frequency. Structures have particular frequencies at which they resonate. This phenomenon (e.g., waves in a stretched string, vibrating air in a pipe) is used in speech and in the design of all musical instruments.
 
-PS4.B: ELECTROMAGNETIC RADIATION
+*** PS4.B: ELECTROMAGNETIC RADIATION
 
 What is light?
 How can one explain the varied effects that involve light?
@@ -455,7 +446,7 @@ All electromagnetic radiation travels through a vacuum at the same speed, called
 
 Any object emits a spectrum of electromagnetic radiation that depends on its temperature. In addition, atoms of each element emit and preferentially absorb characteristic frequencies of light. These spectral lines allow identification of the presence of the element, even in microscopic quantities or for remote objects, such as a star. Nuclear transitions that emit or absorb gamma radiation also have distinctive gamma ray wavelengths, a phenomenon that can be used to identify and trace specific radioactive isotopes.
 
-Grade Band Endpoints for PS4.B
+**** Grade Band Endpoints for PS4.B
 
 By the end of grade 2. Objects can be seen only when light is available to illuminate them. Very hot objects give off light (e.g., a fire, the sun).
 
@@ -489,7 +480,7 @@ When light or longer wavelength electromagnetic radiation is absorbed in matter,
 
 Atoms of each element emit and absorb characteristic frequencies of light, and nuclear transitions have distinctive gamma ray wavelengths. These characteristics allow identification of the presence of an element, even in microscopic quantities.
 
-PS4.C: INFORMATION TECHNOLOGIES AND INSTRUMENTATION
+*** PS4.C: INFORMATION TECHNOLOGIES AND INSTRUMENTATION
 
 How are instruments that transmit and detect waves used to extend human senses?
 
@@ -505,7 +496,7 @@ Page 137
 Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 known how fast sound travels in water and light travels in a vacuum. The better the interaction of the wave with the medium is understood, the more detailed the information that can be extracted (e.g., medical imaging or astronomical observations at multiple frequencies).
 
-Grade Band Endpoints for PS4.C
+**** Grade Band Endpoints for PS4.C
 
 By the end of grade 2. People use their senses to learn about the world around them. Their eyes detect light, their ears detect sound, and they can feel vibrations by touch.
 
@@ -523,9 +514,8 @@ By the end of grade 12. Multiple technologies based on the understanding of wave
 
 Knowledge of quantum physics enabled the development of semiconductors, computer chips, and lasers, all of which are now essential components of modern imaging, communications, and information technologies. (Boundary: Details of quantum physics are not formally taught at this grade level.)
 
-Page 138
-Suggested Citation: "5 Dimension 3: Disciplinary Core Ideas - Physical Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-REFERENCES
+
+** REFERENCES
 
 1. National Research Council. (1996). National Science Education Standards. National Committee for Science Education Standards and Assessment. Washington, DC: National Academy Press.
 
@@ -628,7 +618,7 @@ of tissues and organs (e.g., circulatory, respiratory, nervous, musculoskeletal)
 
 Special structures within cells are also responsible for specific cellular functions. The essential functions of a cell involve chemical reactions between many types of molecules, including water, proteins, carbohydrates, lipids, and nucleic acids. All cells contain genetic information, in the form of DNA. Genes are specific regions within the extremely large DNA molecules that form the chromosomes. Genes contain the instructions that code for the formation of molecules called proteins, which carry out most of the work of cells to perform the essential functions of life. That is, proteins provide structural components, serve as signaling devices, regulate cell activities, and determine the performance of cells through their enzymatic actions.
 
-Grade Band Endpoints for LS1.A
+**** Grade Band Endpoints for LS1.A
 
 By the end of grade 2. All organisms have external parts. Different animals use their body parts in different ways to see, hear, grasp objects, protect themselves, move from place to place, and seek, find, and take in food, water and air. Plants also have different parts (roots, stems, leaves, flowers, fruits) that help them survive, grow, and produce more plants.
 
@@ -656,7 +646,7 @@ Page 146
 Suggested Citation: "6 Dimension 3: Disciplinary Core Ideas - Life Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 called meiosis occurs and results in the production of sex cells, such as gametes (sperm and eggs) or spores, which contain only one member from each chromosome pair in the parent cell.
 
-Grade Band Endpoints for LS1.B
+**** Grade Band Endpoints for LS1.B
 
 By the end of grade 2. Plants and animals have predictable characteristics at different stages of development. Plants and animals grow and change. Adult plants and animals can have young. In many kinds of animals, parents and the offspring themselves engage in behaviors that help the offspring to survive.
 
@@ -680,7 +670,7 @@ Sustaining life requires substantial energy and matter inputs. The complex struc
 
 In most cases, the energy needed for life is ultimately derived from the sun through photosynthesis (although in some ecologically important cases, energy is derived from reactions involving inorganic chemicals in the absence of sunlight—e.g., chemosynthesis). Plants, algae (including phytoplankton), and other energy-fixing microorganisms use sunlight, water, and carbon dioxide to facilitate photosynthesis, which stores energy, forms plant matter, releases oxygen, and maintains plants’ activities. Plants and algae—being the resource base for animals, the animals that feed on animals, and the decomposers—are energy-fixing organisms that sustain the rest of the food web.
 
-Grade Band Endpoints for LS1.C
+**** Grade Band Endpoints for LS1.C
 
 By the end of grade 2. All animals need food in order to live and grow. They obtain their food from plants or from other animals. Plants need water and light to live and grow.
 
@@ -700,7 +690,7 @@ How do organisms detect, process, and use information about the environment?
 
 An organism’s ability to sense and respond to its environment enhances its chance of surviving and reproducing. Animals have external and internal sensory receptors that detect different kinds of information, and they use internal mechanisms for processing and storing it. Each receptor can respond to different inputs (electromagnetic, mechanical, chemical), some receptors respond by transmitting impulses that travel along nerve cells. In complex organisms, most such inputs travel to the brain, which is divided into several distinct regions and circuits that serve primary roles, in particular functions such as visual perception, auditory perception, interpretation of perceptual information, guidance of motor movement, and decision making. In addition, some of the brain’s circuits give rise to emotions and store memories. Brain function also involves multiple interactions between the various regions to form an integrated sense of self and the surrounding world.
 
-Grade Band Endpoints for LS1.D
+**** Grade Band Endpoints for LS1.D
 
 By the end of grade 2. Animals have body parts that capture and convey different kinds of information needed for growth and survival—for example, eyes for light, ears for sounds, and skin for temperature or touch. Animals respond to these inputs with behaviors that help them survive (e.g., find food, run from a predator). Plants also respond to some external inputs (e.g., turn leaves toward the sun).
 
@@ -730,7 +720,7 @@ Ecosystems are ever changing because of the interdependence of organisms of the 
 
 
 
-Grade Band Endpoints for LS2.A
+**** Grade Band Endpoints for LS2.A
 
 By the end of grade 2. Animals depend on their surroundings to get what they need, including food, water, shelter, and a favorable temperature. Animals depend on plants or other animals for food. They use their senses to find food and water, and they use their body parts to gather, catch, eat, and chew the food. Plants depend on air, water, minerals (in the soil), and light to grow. Animals can move around, but plants cannot, and they often depend on animals for pollination or to move their seeds around. Different plants survive better in different settings because they have varied needs for water, minerals, and sunlight.
 
@@ -756,7 +746,7 @@ material for growth and repair of tissue. Energy from light is needed for plants
 
 The carbon cycle provides an example of matter cycling and energy flow in ecosystems. Photosynthesis, digestion of plant matter, respiration, and decomposition are important components of the carbon cycle, in which carbon is exchanged between the biosphere, atmosphere, oceans, and geosphere through chemical, physical, geological, and biological processes.
 
-Grade Band Endpoints for LS2.B
+**** Grade Band Endpoints for LS2.B
 
 By the end of grade 2. Organisms obtain the materials they need to grow and survive from the environment. Many of these materials come from organisms and are used again by other organisms.
 
@@ -788,7 +778,7 @@ variety of natural reasons. Changes may derive from the fall of canopy trees in 
 
 Species in an environment develop behavioral and physiological patterns that facilitate their survival under the prevailing conditions, but these patterns may be maladapted when conditions change or new species are introduced. Ecosystems with a wide variety of species—that is, greater biodiversity—tend to be more resilient to change than those with few species.
 
-Grade Band Endpoints for LS2.C
+**** Grade Band Endpoints for LS2.C
 
 By the end of grade 2. The places where plants and animals live often change, sometimes slowly and sometimes rapidly. When animals and plants get too hot or too cold, they may die. If they cannot find enough food, water, or air, they may die.
 
@@ -812,7 +802,7 @@ How do organisms interact in groups so as to benefit individuals?
 
 Group behaviors are found in organisms ranging from unicellular slime molds to ants to primates, including humans. Many species, with a strong drive for social affiliation, live in groups formed on the basis of genetic relatedness, physical proximity, or other recognition mechanisms (which may be species specific). Group behavior evolved because group membership can increase the chances of survival for individuals and their relatives. While some groups are stable over long periods of time, others are fluid, with members moving in and out. Groups often dissolve if their size or operation becomes counterproductive, if dominant members lose their place, or if other key members are removed from the group. Group inter-dependence is so strong that animals that usually live in groups suffer, behaviorally as well as physiologically, when reared in isolation, even if all of their physical needs are met.
 
-Grade Band Endpoints for LS2.D
+**** Grade Band Endpoints for LS2.D
 
 By the end of grade 2. Being part of a group helps animals obtain food, defend themselves, and cope with changes. Groups may serve different functions and vary dramatically in size.
 
@@ -844,7 +834,7 @@ How are the characteristics of one generation related to the previous generation
 
 In all organisms, the genetic instructions for forming species’ characteristics are carried in the chromosomes. Each chromosome consists of a single very long DNA molecule, and each gene on the chromosome is a particular segment of that DNA. DNA molecules contain four different kinds of building blocks, called nucleotides, linked together in a sequential chain. The sequence of nucleotides spells out the information in a gene. Before a cell divides, the DNA sequence of its chromosomes is replicated and each daughter cell receives a copy. DNA controls the expression of proteins by being transcribed into a “messenger” RNA, which is translated in turn by the cellular machinery into a protein. In effect, proteins build an organism’s identifiable traits. When organisms reproduce, genetic information is transferred to their offspring, with half coming from each parent in sexual reproduction. Inheritance is the key factor causing the similarity among individuals in a species population.
 
-Grade Band Endpoints for LS3.A
+**** Grade Band Endpoints for LS3.A
 
 By the end of grade 2. Organisms have characteristics that can be similar or different. Young animals are very much, but not exactly, like their parents and also resemble other animals of the same kind. Plants also are very much, but not exactly, like their parents and resemble other plants of the same kind.
 
@@ -872,7 +862,7 @@ Why do individuals of the same species vary in how they look, function, and beha
 
 Variation among individuals of the same species can be explained by both genetic and environmental factors. Individuals within a species have similar but not identical genes. In sexual reproduction, variations in traits between parent and offspring arise from the particular set of chromosomes (and their respective multiple genes) inherited, with each parent contributing half of each chromosome pair. More rarely, such variations result from mutations, which are changes in the information that genes carry. Although genes control the general traits of any given organism, other parts of the DNA and external environmental factors can modify an individual’s specific development, appearance, behavior, and likelihood of producing offspring. The set of variations of genes present, together with the interactions of genes with their environment, determines the distribution of variation of traits in a population.
 
-Grade Band Endpoints for LS3.B
+**** Grade Band Endpoints for LS3.B
 
 By the end of grade 2. Individuals of the same kind of plant or animal are recognizable as similar but can also vary in many ways.
 
@@ -905,7 +895,7 @@ Biological evolution, the process by which all living things have evolved over m
 
 Evidence for common ancestry can be found in the fossil record, from comparative anatomy and embryology, from the similarities of cellular processes and structures, and from comparisons of DNA sequences between species. The understanding of evolutionary relationships has recently been greatly accelerated by using new molecular tools to study developmental biology, with researchers dissecting the genetic basis for some of the changes seen in the fossil record, as well as those that can be inferred to link living species (e.g., the armadillo) to their ancestors (e.g., glyptodonts, a kind of extinct gigantic armadillo).
 
-Grade Band Endpoints for LS4.A
+**** Grade Band Endpoints for LS4.A
 
 By the end of grade 2. Some kinds of plants and animals that once lived on Earth (e.g., dinosaurs) are no longer found anywhere, although others now living (e.g., lizards) resemble them in some ways.
 
@@ -929,7 +919,7 @@ Genetic variation in a species results in individuals with a range of traits. In
 
 Page 164
 Suggested Citation: "6 Dimension 3: Disciplinary Core Ideas - Life Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-Grade Band Endpoints for LS4.B
+**** Grade Band Endpoints for LS4.B
 
 By the end of grade 2. [Intentionally left blank.]
 
@@ -951,7 +941,7 @@ offspring. Over time, adaptation can lead to the formation of new species. In so
 
 Adaption by natural selection is ongoing. For example it is seen in the emergence of antibiotic-resistant bacteria. Organisms like bacteria, in which multiple generations occur over shorter time spans, evolve more rapidly than those for which each generation takes multiple years.
 
-Grade Band Endpoints for LS4.C
+**** Grade Band Endpoints for LS4.C
 
 By the end of grade 2. Living things can survive only where their needs are met. If some places are too hot or too cold or have too little water or food, plants and animals may not be able to live there.
 
@@ -975,7 +965,7 @@ What is biodiversity, how do humans affect it, and how does it affect humans?
 
 Human beings are part of and depend on the natural world. Biodiversity—the multiplicity of genes, species, and ecosystems—provides humans with renewable resources, such as food, medicines, and clean water. Humans also benefit from “ecosystem services,” such as climate stabilization, decomposition of wastes, and pollination that are provided by healthy (i.e., diverse and resilient) ecosystems. The resources of biological communities can be used within sustainable limits, but in many cases humans affect these ecosystems in ways—including habitat destruction, pollution of air and water, overexploitation of resources, introduction of invasive species, and climate change—that prevent the sustainable use of resources and lead to ecosystem degradation, species extinction, and the loss of valuable ecosystem services.
 
-Grade Band Endpoints for LS4.D
+**** Grade Band Endpoints for LS4.D
 
 By the end of grade 2. There are many different kinds of living things in any area, and they exist in different places on land and in water.
 
@@ -1112,7 +1102,7 @@ Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sc
 
 Stars’ radiation of visible light and other forms of energy can be measured and studied to develop explanations about the formation, age, and composition of the universe. Stars go through a sequence of developmental stages—they are formed; evolve in size, mass, and brightness; and eventually burn out. Material from earlier stars that exploded as supernovas is recycled to form younger stars and their planetary systems. The sun is a medium-sized star about halfway through its predicted life span of about 10 billion years.
 
-Grade Band Endpoints for ESS1.A
+**** Grade Band Endpoints for ESS1.A
 
 By the end of grade 2. Patterns of the motion of the sun, moon, and stars in the sky can be observed, described, and predicted. At night one can see the light coming from many stars with the naked eye, but telescopes make it possible to see many more and to observe them and the moon and planets in greater detail.
 
@@ -1142,7 +1132,7 @@ Page 176
 Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 a result of that tilt. The intensity of sunlight striking Earth’s surface is greatest at the equator. Seasonal variations in that intensity are greatest at the poles.
 
-Grade Band Endpoints for ESS1.B
+**** Grade Band Endpoints for ESS1.B
 
 By the end of grade 2. Seasonal patterns of sunrise and sunset can be observed, described, and predicted.
 
@@ -1170,7 +1160,7 @@ Page 178
 Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 The geological time scale organizes Earth’s history into the increasingly long time intervals of eras, periods, and epochs. Major historical events include the formation of mountain chains and ocean basins, volcanic activity, the evolution and extinction of living organisms, periods of massive glaciation, and development of watersheds and rivers. Because many individual plant and animal species existed during known time periods (e.g., dinosaurs), the location of certain types of fossils in the rock record can reveal the age of the rocks and help geologists decipher the history of landforms.
 
-Grade Band Endpoints for ESS1.C
+**** Grade Band Endpoints for ESS1.C
 
 By the end of grade 2. Some events on Earth occur in cycles, like day and night, and others have a beginning and an end, like a volcanic eruption. Some events, like an earthquake, happen very quickly; others, such as the formation of the Grand Canyon, occur very slowly, over a time period much longer than one can observe.
 
@@ -1212,7 +1202,7 @@ Earth exchanges mass and energy with the rest of the solar system. It gains or l
 
 Earth’s systems are dynamic; they interact over a wide range of temporal and spatial scales and continually react to changing influences, including human activities. Components of Earth’s systems may appear stable, change slowly over long periods of time, or change abruptly, with significant consequences for living organisms. Changes in part of one system can cause further changes to that system or to other systems, often in surprising and complex ways.
 
-Grade Band Endpoints for ESS2.A
+**** Grade Band Endpoints for ESS2.A
 
 By the end of grade 2. Wind and water can change the shape of the land. The resulting landforms, together with the materials on the land, provide homes for living things.
 
@@ -1250,7 +1240,7 @@ the plates are being pushed together to create mountains or deep ocean trenches,
 
 This history is still being written. Continents are continually being shaped and reshaped by competing constructive and destructive geological processes. North America, for example, has gradually grown in size over the past 4 billion years through a complex set of interactions with other continents, including the addition of many new crustal segments.
 
-Grade Band Endpoints for ESS2.B
+**** Grade Band Endpoints for ESS2.B
 
 By the end of grade 2. Rocks, soils, and sand are present in most areas where plants and animals live. There may also be rivers, streams, lakes, and ponds. Maps show where things are located. One can map the shapes and kinds of land and water in any area.
 
@@ -1274,7 +1264,7 @@ About 97 percent of Earth’s water is in the ocean, and most fresh water is con
 
 Water participates both in the dissolution and formation of Earth’s materials. The downward flow of water, both in liquid and solid form, shapes landscapes through the erosion, transport, and deposition of sediment. Shoreline waves in the ocean and lakes are powerful agents of erosion. Over millions of years, coastlines have moved back and forth over continents by hundreds of kilometers, largely due to the rise and fall of sea level as the climate changed (e.g., ice ages).
 
-Grade Band Endpoints for ESS2.C
+**** Grade Band Endpoints for ESS2.C
 
 By the end of grade 2. Water is found in the ocean, rivers, lakes, and ponds. Water exists as solid ice and in liquid form. It carries soil and rocks from one place to another and determines the variety of life forms that can live in a particular location.
 
@@ -1316,7 +1306,7 @@ Natural factors that cause climate changes over human time scales (tens or hundr
 
 Page 188
 Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
-Grade Band Endpoints for ESS2.D
+**** Grade Band Endpoints for ESS2.D
 
 By the end of grade 2. Weather is the combination of sunlight, wind, snow or rain, and temperature in a particular region at a particular time. People measure these conditions to describe and record the weather and to notice patterns over time.
 
@@ -1348,7 +1338,7 @@ through the reservoirs represented by the ocean, land, life, and atmosphere. The
 
 As Earth changes, life on Earth adapts and evolves to those changes, so just as life influences other Earth systems, other Earth systems influence life. Life and the planet’s nonliving systems can be said to co-evolve.
 
-Grade Band Endpoints for ESS2.E
+**** Grade Band Endpoints for ESS2.E
 
 By the end of grade 2. Plants and animals (including humans) depend on the land, water, and air to live and grow. They in turn can change their environment (e.g., the shape of land, the flow of water).
 
@@ -1384,7 +1374,7 @@ Page 192
 Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 cost of energy from renewable resources, such as sunlight, and some regulations are favoring their use. As a result, future energy supplies are likely to come from a much wider range of sources.
 
-Grade Band Endpoints for ESS3.A
+**** Grade Band Endpoints for ESS3.A
 
 By the end of grade 2. Living things need water, air, and resources from the land, and they try to live in places that have the things they need. Humans use natural resources for everything they do: for example, they use soil and water to grow food, wood to burn to provide heat or to build shelters, and materials such as iron or copper extracted from Earth to make cooking pans.
 
@@ -1410,7 +1400,7 @@ Some natural hazards are preceded by geological activities that allow for reliab
 
 Natural hazards and other geological events have shaped the course of human history, sometimes significantly altering the size of human populations or driving human migrations. Natural hazards can be local, regional, or global in origin, and even local events can have distant impacts because of the interconnectedness of human societies and Earth’s systems. Human activities can contribute to the frequency and intensity of some natural hazards (e.g., flooding, forest fires), and risks from natural hazards increase as populations—and population densities—increase in vulnerable locations.
 
-Grade Band Endpoints for ESS3.B
+**** Grade Band Endpoints for ESS3.B
 
 By the end of grade 2. Some kinds of severe weather are more likely than others in a given region. Weather scientists forecast severe weather so that communities can prepare for and respond to these events.
 
@@ -1442,7 +1432,7 @@ Some negative effects of human activities are reversible with informed and respo
 
 The sustainability of human societies and of the biodiversity that supports them requires responsible management of natural resources not only to reduce existing adverse impacts but also to prevent such impacts to the extent possible. Scientists and engineers can make major contributions by developing technologies that produce less pollution and waste and that preclude ecosystem degradation.
 
-Grade Band Endpoints for ESS3.C
+**** Grade Band Endpoints for ESS3.C
 
 By the end of grade 2. Things that people do to live comfortably can affect the world around them. But they can make choices that reduce their impacts on the land, water, air, and other living things—for example, by reducing trash through reuse and recycling.
 
@@ -1478,7 +1468,7 @@ Page 198
 Suggested Citation: "7 Dimension 3: Disciplinary Core Ideas - Earth and Space Sciences." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 human activities. The prospect of future impacts of climate change due to further increases in atmospheric carbon is prompting consideration of how to avoid or restrict such increases.
 
-Grade Band Endpoints for ESS3.D
+**** Grade Band Endpoints for ESS3.D
 
 By the end of grade 2. [Intentionally left blank.]
 
@@ -1613,7 +1603,7 @@ is actually built. Mathematical models are often embedded in computer-based simu
 
 Data from models and experiments can be analyzed to make decisions about modifying a design. The analysis may reveal performance information, such as which criteria a design meets, or predict how well the overall designed system or system component will behave under certain conditions. If analysis reveals that the predicted performance does not align with desired criteria, the design can be adjusted.
 
-Grade Band Endpoints for ETS1.B
+**** Grade Band Endpoints for ETS1.B
 
 By the end of grade 2. Designs can be conveyed through sketches, drawings, or physical models. These representations are useful in communicating ideas for a problem’s solutions to other people. To design something complicated, one may need to break the problem into parts and attend to each part separately but must then bring the parts together to test the overall plan.
 
@@ -1645,7 +1635,7 @@ Optimization often requires making trade-offs among competing criteria. For exam
 
 The decision as to which criteria are critical and which ones can be traded off is a judgment based on the situation and the perceived needs of the end-user of the product or system. Because many factors—including environmental or health impacts, available technologies, and the expectations of users—change over time and vary from place to place, a design solution that is considered optimal at one time and place may appear far from optimal at other times and places. Thus different designs, each of them optimized for different conditions, are often needed.
 
-Grade Band Endpoints for ETS1.C
+**** Grade Band Endpoints for ETS1.C
 
 By the end of grade 2. Because there is always more than one possible solution to a problem, it is useful to compare designs, test them, and discuss their strengths and weaknesses.
 
@@ -1679,7 +1669,7 @@ Together, advances in science, engineering, and technology can have—and indeed
 
 engineering. Advances in science offer new capabilities, new materials, or new understanding of processes that can be applied through engineering to produce advances in technology. Advances in technology, in turn, provide scientists with new capabilities to probe the natural world at larger or smaller scales; to record, manage, and analyze data; and to model ever more complex systems with greater precision. In addition, engineers’ efforts to develop or improve technologies often raise new questions for scientists’ investigation.
 
-Grade Band Endpoints for ETS2.A
+**** Grade Band Endpoints for ETS2.A
 
 By the end of grade 2. People encounter questions about the natural world every day. There are many types of tools produced by engineering that can be used in science to help answer these questions through observation or measurement. Observations and measurements are also used in engineering to help test and refine design ideas.
 
@@ -1707,7 +1697,7 @@ Page 213
 Suggested Citation: "8 Dimension 3: Disciplinary Core Ideas - Engineering, Technology, and Applications of Science." National Research Council. 2012. A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. doi: 10.17226/13165.
 Not only do science and engineering affect society, but society’s decisions (whether made through market forces or political processes) influence the work of scientists and engineers. These decisions sometimes establish goals and priorities for improving or replacing technologies; at other times they set limits, such as in regulating the extraction of raw materials or in setting allowable levels of pollution from mining, farming, and industry.
 
-Grade Band Endpoints for ETS2.B
+**** Grade Band Endpoints for ETS2.B
 
 By the end of grade 2. People depend on various technologies in their lives; human life would be very different without technology. Every human-made product is designed by applying some knowledge of the natural world and is built by using materials derived from the natural world, even when the materials are not themselves natural—for example, spoons made from refined metals. Thus, developing and using technology has impacts on the natural world.
 
