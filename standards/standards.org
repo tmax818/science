@@ -1,0 +1,163 @@
+#+startup: indent
+
+
+* HS-PS1-1
+
+Use the periodic table as a model to predict the relative properties of elements based on the patterns of electrons in the outermost energy level of atoms.
+[Clarification Statement: Examples of properties that could be predicted from patterns could include reactivity of metals, types of bonds formed, numbers of bonds formed, and reactions with oxygen.] 
+[Assessment Boundary: Assessment is limited to main group elements. Assessment does not include quantitative understanding of ionization energy beyond relative trends.]
+
+The performance expectation above was developed using the following elements from A Framework for K-12 Science Education:
+
+** Science and Engineering Practices
+
+*** Developing and Using Models
+Modeling in 9-12 builds on K-8 and progresses to using, synthesizing, and developing models to predict and show relationships among variables between systems and their components in the natural and designed world(s).
+- Use a model to predict the relationships between systems or between components of a system.
+
+** Disciplinary Core Ideas
+
+*** PS1.A: Structure and Properties of Matter
+
+- Each atom has a charged substructure consisting of a nucleus, which is made of protons and neutrons, surrounded by electrons.
+
+- The periodic table orders elements horizontally by the number of protons in the atom’s nucleus and places those with similar chemical properties in columns. The repeating patterns of this table reflect patterns of outer electron states.
+
+** Crosscutting Concepts
+
+*** Patterns
+- Different patterns may be observed at each of the scales at which a system is studied and can provide evidence for causality in explanations of phenomena.
+
+** Observable features of the student performance by the end of the course:
+
+*** 1 Components of the model
+
+**** From the given model, students identify and describe* the components of the model that are relevant for their predictions, including:
+i. Elements and their arrangement in the periodic table;
+ii. A positively-charged nucleus composed of both protons and neutrons, surrounded by negatively-charged electrons;
+iii. Electrons in the outermost energy level of atoms (i.e., valence electrons); and
+iv. The number of protons in each element.
+
+*** 2 Relationships
+**** Students identify and describe* the following relationships between components in the given model, including:
+- The arrangement of the main groups of the periodic table reflects the patterns of outermost electrons.
+- Elements in the periodic table are arranged by the numbers of protons in atoms.
+
+*** 3 Connections
+**** Students use the periodic table to predict the patterns of behavior of the elements based on the attraction and repulsion between electrically charged particles and the patterns of outermost electrons that determine the typical reactivity of an atom.
+
+**** Students predict the following patterns of properties:
+i. The number and types of bonds formed (i.e. ionic, covalent, metallic) by an element and between elements;
+ii. The number and charges in stable ions that form from atoms in a group of the periodic table;
+iii. The trend in reactivity and electronegativity of atoms down a group, and across a row in the periodic table, based on attractions of outermost (valence) electrons to the nucleus; and
+iv. The relative sizes of atoms both across a row and down a group in the periodic table.
+
+* HS-PS1-2
+
+Construct and revise an explanation for the outcome of a simple chemical reaction based on the outermost electron states of atoms, trends in the periodic table, and
+knowledge of the patterns of chemical properties. 
+[Clarification Statement: Examples of chemical reactions could include the reaction of sodium and chlorine, of carbon and oxygen, or of carbon and hydrogen.] 
+[Assessment Boundary: Assessment is limited to chemical reactions involving main group elements and combustion reactions.]
+
+The performance expectation above was developed using the following elements from A Framework for K-12 Science Education:
+
+** Science and Engineering Practices
+*** Constructing Explanations and Designing Solutions
+Constructing explanations and designing solutions in 9-12 builds on K-8 experiences and progresses to explanations and designs that are supported by multiple and independent student-generated sources of evidence consistent with scientific ideas, principles, and theories.
+- Construct and revise an explanation based on valid and reliable evidence obtained from a variety of sources (including students’ own investigations, models, theories, simulations, and peer review) and the assumption that theories and laws that describe the natural world operate today as they did in the past and will continue to do so in the future.
+
+** Disciplinary Core Ideas
+
+*** PS1.A: Structure and Properties of Matter
+- The periodic table orders elements horizontally by the number of protons in the atom’s nucleus and places those with
+similar chemical properties in columns. The repeating patterns of this table reflect patterns of outer electron states.
+
+*** PS1.B: Chemical Reactions
+- The fact that atoms are conserved, together with knowledge of the chemical properties of the elements
+involved, can be used to describe and predict chemical reactions.
+
+** Crosscutting Concepts
+
+*** Patterns
+- Different patterns may be observed at each of the scales at which a system is studied and can provide evidence for causality in explanations of phenomena.
+
+** Observable features of the student performance by the end of the course:
+
+*** 1 Articulating the explanation of phenomena
+
+**** Students construct an explanation of the outcome of the given reaction, including:
+i. The idea that the total number of atoms of each element in the reactant and products is the same;
+ii. The numbers and types of bonds (i.e., ionic, covalent) that each atom forms, as determined by the outermost (valence) electron states and the electronegativity;
+iii. The outermost (valence) electron state of the atoms that make up both the reactants and the products of the reaction is based on their position in the periodic table; and
+iv. A discussion of how the patterns of attraction allow the prediction of the type of reaction that occurs (e.g., formation of ionic compounds, combustion of hydrocarbons).
+
+*** 2 Evidence
+**** Students identify and describe* the evidence to construct the explanation, including:
+i. Identification of the products and reactants, including their chemical formulas and the arrangement of their outermost (valence) electrons;
+ii. Identification that the number and types of atoms are the same both before and after a reaction;
+iii. Identification of the numbers and types of bonds (i.e., ionic, covalent) in both the reactants and the products;
+iv. The patterns of reactivity (e.g., the high reactivity of alkali metals) at the macroscopic level as determined by using the periodic table; and
+v. The outermost (valence) electron configuration and the relative electronegativity of the
+atoms that make up both the reactants and the products of the reaction based on their position in the periodic table.
+
+*** 3 Reasoning
+**** Students describe* their reasoning that connects the evidence, along with the assumption that theories and laws that describe their natural world operate today as they did in the past and will continue to do so in the future, to construct an explanation for how the patterns of outermost electrons and the electronegativity of elements can be used to predict the number and types of bonds each element forms.
+**** In the explanation, students describe* the causal relationship between the observable macroscopic patterns of reactivity of elements in the periodic table and the patterns of outermost electrons for each atom and its relative electronegativity.
+*** 4 Revising the explanation
+**** Given new evidence or context, students construct a revised or expanded explanation about the outcome of a chemical reaction and justify the revision.
+
+
+* HS-PS1-3 
+
+Plan and conduct an investigation to gather evidence to compare the structure of substances at the bulk scale to infer the strength of electrical forces between particles. 
+
+[Clarification Statement: Emphasis is on understanding the strengths of forces between particles, not on naming specific intermolecular forces (such as dipole-dipole).
+Examples of particles could include ions, atoms, molecules, and networked materials (such as graphite). Examples of bulk properties of substances could include the melting point and
+boiling point, vapor pressure, and surface tension.] 
+
+[Assessment Boundary: Assessment does not include Raoult’s law calculations of vapor pressure.]
+
+The performance expectation above was developed using the following elements from A Framework for K-12 Science Education:
+
+** Science and Engineering Practices
+
+*** Planning and Carrying Out Investigations
+Planning and carrying out investigations in 9-12 builds on K-8 experiences and progresses to include investigations that provide evidence for and test conceptual, mathematical, physical, and empirical models.
+- Plan and conduct an investigation individually and collaboratively to produce data to serve as the basis for evidence, and in the design: decide on types, how much, and accuracy of data needed to produce reliable measurements and consider limitations on the precision of the data (e.g., number of trials, cost, risk, time), and refine the design accordingly.
+** Disciplinary Core Ideas
+*** PS1.A: Structure and Properties of Matter
+- The structure and interactions of matter at the bulk scale are determined by electrical forces within and between atoms.
+** Crosscutting Concepts
+*** Patterns
+- Different patterns may be observed at each of the scales at which a system is studied and can provide evidence for causality in explanations of phenomena.
+
+** Observable features of the student performance by the end of the course:
+*** 1 Identifying the phenomenon to be investigated
+a Students describe* the phenomenon under investigation, which includes the following idea: the
+relationship between the measurable properties (e.g., melting point, boiling point, vapor pressure,
+surface tension) of a substance and the strength of the electrical forces between the particles of
+the substance.
+*** 2 Identifying the evidence to answer this question
+a Students develop an investigation plan and describe* the data that will be collected and the evidence to be derived from the data, including bulk properties of a substance (e.g., melting point and boiling point, volatility, surface tension) that would allow inferences to be made about the strength of electrical forces between particles.
+b Students describe* why the data about bulk properties would provide information about strength of the electrical forces between the particles of the chosen substances, including the following descriptions*:
+i. The spacing of the particles of the chosen substances can change as a result of the
+experimental procedure even if the identity of the particles does not change (e.g., when
+water is boiled the molecules are still present but further apart).
+ii. Thermal (kinetic) energy has an effect on the ability of the electrical attraction between
+particles to keep the particles close together. Thus, as more energy is added to the
+system, the forces of attraction between the particles can no longer keep the particles close together.
+iii. The patterns of interactions between particles at the molecular scale are reflected in the patterns of behavior at the macroscopic scale.
+iv. Together, patterns observed at multiple scales can provide evidence of the causal relationships between the strength of the electrical forces between particles and the
+structure of substances at the bulk scale.
+*** 3 Planning for the investigation
+a In the investigation plan, students include:
+i. A rationale for the choice of substances to compare and a description* of the composition of those substances at the atomic molecular scale.
+ii. A description* of how the data will be collected, the number of trials, and the experimental set up and equipment required.
+b Students describe* how the data will be collected, the number of trials, the experimental set up, and the equipment required.
+*** 4 Collecting the data
+a Students collect and record data — quantitative and/or qualitative — on the bulk properties of substances.
+*** 5 Refining the design
+a Students evaluate their investigation, including evaluation of:
+i. Assessing the accuracy and precision of the data collected, as well as the limitations of the investigation; and
+ii. The ability of the data to provide the evidence required.
+b If necessary, students refine the plan to produce more accurate, precise, and useful data.
